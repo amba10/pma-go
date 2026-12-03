@@ -40,6 +40,58 @@ body {
   overflow: hidden;
 }
 
+/*cover */
+/* Opening */
+
+.cover {
+  color: var(--ivory);
+  padding: 90px 25px;
+ background: #800020;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+}
+
+/* red kiri */
+.cover .red {
+position: absolute;
+width: 974px;
+height: 260px;
+left: -65px;
+top: calc(50% - 260px/2 - 357px);
+
+background: #9D1F1F;
+transform: rotate(90deg);
+}
+
+/* green */
+.cover .green {
+position: absolute;
+width: 974px;
+height: 260px;
+left: 195px;
+top: calc(50% - 260px/2 - 357px);
+
+background: #0B9214;
+transform: rotate(-90deg);
+}
+
+/* abu */
+.cover .abu {
+position: absolute;
+width: 448px;
+height: 559px;
+left: calc(50% - 448px/2);
+top: -139px;
+
+background: #D9D9D9;
+transform: rotate(-180deg);
+
+}
+ 
+
 /* HERO SECTION */
 .hero {
   background: var(--dark-brown);
