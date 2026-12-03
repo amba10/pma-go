@@ -741,3 +741,88 @@ body.intro-active {
     font-size: 11px;
   }
 }
+
+
+/* ==============================
+   OPENING MESSAGE - FULL PAGE
+================================ */
+
+.opening-message-section {
+  position: relative;
+  width: 100%;
+
+  min-height: 100vh;
+  min-height: 100svh;
+
+  box-sizing: border-box;
+  padding: 70px 30px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #F2E9DA;
+  color: #38231F;
+
+  text-align: center;
+}
+
+.opening-message-content {
+  width: 100%;
+  max-width: 460px;
+  margin: auto;
+}
+
+.opening-message-eyebrow {
+  font-family: 'Poppins', sans-serif;
+  font-size: 9px;
+  font-weight: 500;
+  letter-spacing: 3px;
+  color: #A17B43;
+  margin: 0 0 25px;
+}
+
+.opening-message-divider {
+  width: 45px;
+  height: 1px;
+  background: #C5A15A;
+  margin: 0 auto 35px;
+}
+
+.opening-message-text p {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 21px;
+  line-height: 1.55;
+  font-weight: 500;
+  color: #38231F;
+
+  margin: 0 0 22px;
+}
+
+.bottom-divider {
+  margin: 35px auto 18px;
+}
+
+.opening-message-signature {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 18px;
+  font-style: italic;
+  color: #A17B43;
+  margin: 0;
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+
+  .opening-message-section {
+    padding: 65px 27px;
+  }
+
+  .opening-message-text p {
+    font-size: 19px;
+    line-height: 1.5;
+    margin-bottom: 20px;
+  }
+
+}
+
