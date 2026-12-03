@@ -154,3 +154,52 @@ document.addEventListener("DOMContentLoaded", function () {
     }
   });
 });
+
+
+/* =====================================
+   OPENING INVITATION CONTROLLER
+===================================== */
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const introScreen = document.getElementById("introScreen");
+    const openButton = document.getElementById("openInvitation");
+
+    if (!introScreen || !openButton) return;
+
+    let isOpened = false;
+
+    openButton.addEventListener("click", function () {
+
+        // Prevent multiple clicks
+        if (isOpened) return;
+
+        isOpened = true;
+
+        openButton.disabled = true;
+
+        // Start envelope opening animation
+        introScreen.classList.add("is-opening");
+
+        // Wait for envelope animation
+        setTimeout(function () {
+
+            // Fade out opening screen
+            introScreen.classList.add("is-leaving");
+
+            // Remove opening screen after fade transition
+            setTimeout(function () {
+
+                introScreen.remove();
+
+                // Allow scrolling
+                document.body.classList.remove("intro-active");
+
+            }, 850);
+
+        }, 2200);
+
+    });
+
+});
+
