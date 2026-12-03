@@ -736,3 +736,23 @@ body.intro-active {
         transition-duration: 0.01ms !important;
     }
 }
+
+.envelope-flap {
+    transform-style: preserve-3d;
+    backface-visibility: visible;
+}
+
+.envelope-flap::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background: #641E2D;
+
+    clip-path: inherit;
+
+    transform: rotateX(180deg);
+
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+}
