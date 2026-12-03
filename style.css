@@ -514,11 +514,14 @@ body.intro-active {
 }
 
 /* Area klik pita */
-.ribbon-trigger {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
+
+.intro-screen .envelope-stage .ribbon-trigger {
+  position: absolute !important;
+
+  top: calc(50% + 80px) !important;
+  left: 50% !important;
+
+  transform: translate(-50%, -50%) !important;
 
   width: 100%;
   max-width: 1080px;
