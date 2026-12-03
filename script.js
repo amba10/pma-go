@@ -156,50 +156,44 @@ document.addEventListener("DOMContentLoaded", function () {
 });
 
 
-/* =====================================
-   OPENING INVITATION CONTROLLER
-===================================== */
+/* ==============================
+   OPENING INVITATION ANIMATION
+================================ */
 
 document.addEventListener("DOMContentLoaded", function () {
 
-    const introScreen = document.getElementById("introScreen");
-    const openButton = document.getElementById("openInvitation");
+  const introScreen = document.getElementById("introScreen");
+  const openButton = document.getElementById("openInvitation");
 
-    if (!introScreen || !openButton) return;
+  if (!introScreen || !openButton) return;
 
-    let isOpened = false;
+  let isOpened = false;
 
-    openButton.addEventListener("click", function () {
+  openButton.addEventListener("click", function () {
 
-        // Prevent multiple clicks
-        if (isOpened) return;
+    if (isOpened) return;
 
-        isOpened = true;
+    isOpened = true;
+    openButton.disabled = true;
 
-        openButton.disabled = true;
+    // 1. Pita terlepas dan jatuh
+    introScreen.classList.add("is-ribbon-falling");
 
-        // Start envelope opening animation
-        introScreen.classList.add("is-opening");
+    // 2. Tunggu pita jatuh, lalu buka amplop
+    setTimeout(function () {
 
-        // Wait for envelope animation
-        setTimeout(function () {
+      introScreen.classList.add("is-envelope-opening");
 
-            // Fade out opening screen
-            introScreen.classList.add("is-leaving");
+    }, 1700);
 
-            // Remove opening screen after fade transition
-            setTimeout(function () {
+    // 3. Hilangkan opening agar Hero terlihat
+    setTimeout(function () {
 
-                introScreen.remove();
+      introScreen.remove();
+      document.body.classList.remove("intro-active");
 
-                // Allow scrolling
-                document.body.classList.remove("intro-active");
+    }, 3900);
 
-            }, 850);
-
-        }, 2200);
-
-    });
+  });
 
 });
-
