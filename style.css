@@ -1,41 +1,43 @@
 .iphone {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  position: relative;
-  background-color: #ffffff;
+    width: 390px;
+    height: 844px;
+    position: relative;
+    margin: 0 auto;
+    overflow: hidden;
+    background-color: white;
 }
 
 .iphone .opening {
-  position: relative;
-  width: 390px;
-  height: 844px;
-  background-color: #800020;
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background-color: white;
 }
 
+/* Pengaturan semua segitiga */
+.iphone .opening img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+}
+
+/* Segitiga abu-abu */
 .iphone .polygon {
-  position: absolute;
-  top: calc(50.00% - 422px);
-  left: 1px;
-  width: 195px;
-  height: 844px;
+    z-index: 1;
 }
 
+/* Segitiga merah */
 .iphone .img {
-  position: absolute;
-  top: calc(50.00% - 422px);
-  left: 195px;
-  width: 195px;
-  height: 844px;
+    z-index: 2;
 }
 
+/* Segitiga hijau */
 .iphone .polygon-2 {
-  position: absolute;
-  top: 1px;
-  left: calc(50.00% - 194px);
-  width: 388px;
-  height: 419px;
+    z-index: 3;
 }
 
 .iphone .hero {
