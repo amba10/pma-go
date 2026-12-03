@@ -1,0 +1,702 @@
+.iphone {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  background-color: #ffffff;
+}
+
+.iphone .opening {
+  position: relative;
+  width: 390px;
+  height: 844px;
+  background-color: #800020;
+}
+
+.iphone .polygon {
+  position: absolute;
+  top: calc(50.00% - 422px);
+  left: 1px;
+  width: 195px;
+  height: 844px;
+}
+
+.iphone .img {
+  position: absolute;
+  top: calc(50.00% - 422px);
+  left: 195px;
+  width: 195px;
+  height: 844px;
+}
+
+.iphone .polygon-2 {
+  position: absolute;
+  top: 1px;
+  left: calc(50.00% - 194px);
+  width: 388px;
+  height: 419px;
+}
+
+.iphone .hero {
+  position: relative;
+  width: 390px;
+  height: 750px;
+  background-color: #fcdbcb;
+}
+
+.iphone .GRAND-OPENING {
+  position: absolute;
+  top: calc(50.00% - 75px);
+  left: calc(50.00% - 173px);
+  font-family: "Poppins-Black", Helvetica;
+  font-weight: 900;
+  color: #800020;
+  font-size: 75px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 75px;
+}
+
+.iphone .invitation {
+  position: relative;
+  width: 390px;
+  height: 683px;
+  background-color: #fefda5;
+}
+
+.iphone .kami-percaya-bahwa {
+  position: absolute;
+  top: 71px;
+  left: 45px;
+  width: 300px;
+  font-family: "Poppins-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 18px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 22.7px;
+}
+
+.iphone .event-detail {
+  position: relative;
+  width: 390px;
+  height: 650px;
+}
+
+.iphone .text-wrapper {
+  position: absolute;
+  top: 259px;
+  left: calc(50.00% - 76px);
+  font-family: "Poppins-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #000000;
+  font-size: 20px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 25.2px;
+  white-space: nowrap;
+}
+
+.iphone .countdown {
+  position: absolute;
+  top: 118px;
+  left: calc(50.00% - 159px);
+  width: 319px;
+  height: 81px;
+  display: flex;
+  justify-content: center;
+  background-color: #713232;
+}
+
+.iphone .frame {
+  display: inline-flex;
+  margin-top: 8px;
+  width: 304px;
+  height: 62px;
+  margin-left: 1px;
+  position: relative;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+
+.iphone .div {
+  display: flex;
+  width: 304px;
+  align-items: center;
+  gap: 12px;
+  position: relative;
+}
+
+.iphone .div-2 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 8px 18px;
+  position: relative;
+  flex: 1;
+  flex-grow: 1;
+  background-color: #ffffff;
+}
+
+.iphone .number {
+  position: relative;
+  align-self: stretch;
+  margin-top: -1px;
+  font-family: "Poppins-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #000000;
+  font-size: 20px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 25.2px;
+}
+
+.iphone .text-wrapper-2 {
+  position: relative;
+  align-self: stretch;
+  font-family: "Poppins-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #525050;
+  font-size: 12px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 15.1px;
+}
+
+.iphone .minutes {
+  display: flex;
+  flex-direction: column;
+  width: 67px;
+  align-items: center;
+  padding: 8px 12px;
+  position: relative;
+  background-color: #ffffff;
+}
+
+.iphone .number-2 {
+  position: relative;
+  width: 43px;
+  margin-top: -1px;
+  color: #000000;
+  font-size: 20px;
+  line-height: 25.2px;
+  font-family: "Poppins-SemiBold", Helvetica;
+  font-weight: 600;
+  text-align: center;
+  letter-spacing: 0;
+}
+
+.iphone .layer {
+  position: relative;
+  width: 43px;
+  color: #525050;
+  font-size: 12px;
+  line-height: 15.1px;
+  font-family: "Poppins-SemiBold", Helvetica;
+  font-weight: 600;
+  text-align: center;
+  letter-spacing: 0;
+}
+
+.iphone .seconds {
+  position: relative;
+  width: 67px;
+  height: 62px;
+  background-color: #ffffff;
+}
+
+.iphone .layer-2 {
+  position: absolute;
+  top: 11px;
+  left: 7px;
+  width: 53px;
+  color: #000000;
+  font-size: 20px;
+  line-height: 25.2px;
+  font-family: "Poppins-SemiBold", Helvetica;
+  font-weight: 600;
+  text-align: center;
+  letter-spacing: 0;
+}
+
+.iphone .number-3 {
+  position: absolute;
+  top: 36px;
+  left: 7px;
+  width: 53px;
+  color: #525050;
+  font-size: 12px;
+  line-height: 15.1px;
+  font-family: "Poppins-SemiBold", Helvetica;
+  font-weight: 600;
+  text-align: center;
+  letter-spacing: 0;
+}
+
+.iphone .tanggal {
+  display: flex;
+  width: 283px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 5px 12px;
+  position: absolute;
+  top: 211px;
+  left: calc(50.00% - 141px);
+}
+
+.iphone .text-wrapper-3 {
+  position: relative;
+  width: fit-content;
+  margin-top: -1px;
+  font-family: "Poppins-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #000000;
+  font-size: 20px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 25.2px;
+  white-space: nowrap;
+}
+
+.iphone .p {
+  position: absolute;
+  top: 80px;
+  left: calc(50.00% - 131px);
+  font-family: "Poppins-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #000000;
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 20.2px;
+  white-space: nowrap;
+}
+
+.iphone .peta {
+  position: absolute;
+  top: 288px;
+  left: 36px;
+  width: 311px;
+  height: 250px;
+  background-color: #ffd4d4;
+  border-radius: 8px;
+}
+
+.iphone .arah {
+  position: absolute;
+  top: 556px;
+  left: calc(50.00% - 150px);
+  width: 301px;
+  height: 39px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #400b09;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.iphone .text-wrapper-4 {
+  height: 25px;
+  width: 143px;
+  font-family: "Poppins-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #ffffff;
+  font-size: 20px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 25.2px;
+  white-space: nowrap;
+}
+
+.iphone .RSVP {
+  position: relative;
+  width: 390px;
+  height: 740px;
+  background-color: #400b09;
+}
+
+.iphone .form {
+  position: relative;
+  top: calc(50.00% - 338px);
+  left: calc(50.00% - 182px);
+  width: 365px;
+  height: 676px;
+  display: flex;
+  flex-direction: column;
+  background-color: #ffca8e;
+  border-radius: 30px;
+  overflow: hidden;
+}
+
+.iphone .nama {
+  margin-left: 2px;
+  height: 80px;
+  width: 327px;
+  align-self: center;
+  margin-top: 59px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.iphone .text-wrapper-5 {
+  margin-left: -265px;
+  height: 19px;
+  width: 48px;
+  font-family: "Poppins-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #000000;
+  font-size: 15px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 18.9px;
+  white-space: nowrap;
+}
+
+.iphone .input-default {
+  display: flex;
+  margin-left: -2px;
+  height: 57px;
+  width: 325px;
+  position: relative;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+  padding: 10px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.iphone .text-wrapper-6 {
+  position: relative;
+  flex: 1;
+  font-family: "Poppins-Regular", Helvetica;
+  font-weight: 400;
+  color: #7b7b7b;
+  font-size: 12px;
+  letter-spacing: 0;
+  line-height: 15.1px;
+}
+
+.iphone .whatsapp {
+  margin-left: 2px;
+  height: 79px;
+  width: 327px;
+  align-self: center;
+  margin-top: 13px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+}
+
+.iphone .text-wrapper-7 {
+  margin-left: -233px;
+  height: 19px;
+  width: 80px;
+  font-family: "Poppins-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #000000;
+  font-size: 15px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 18.9px;
+  white-space: nowrap;
+}
+
+.iphone .text-wrapper-8 {
+  margin-left: 28px;
+  width: 167px;
+  height: 19px;
+  margin-top: 14px;
+  font-family: "Poppins-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #000000;
+  font-size: 15px;
+  letter-spacing: 0;
+  line-height: 18.9px;
+  white-space: nowrap;
+}
+
+.iphone .open-kehadiran {
+  display: flex;
+  margin-left: 1px;
+  height: 57px;
+  width: 320px;
+  align-self: center;
+  position: relative;
+  margin-top: 2px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.iphone .konfirmasi {
+  display: flex;
+  height: 57px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 16px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  background-color: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.iphone .text-wrapper-9 {
+  position: relative;
+  width: fit-content;
+  font-family: "Poppins-Regular", Helvetica;
+  font-weight: 400;
+  color: #7b7b7b;
+  font-size: 12px;
+  letter-spacing: 0;
+  line-height: 15.1px;
+  white-space: nowrap;
+}
+
+.iphone .chevron-down {
+  position: relative;
+  width: 16px;
+  height: 16px;
+}
+
+.iphone .frame-2 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.iphone .value {
+  height: 57px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 10px;
+  padding: 10px 16px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.iphone .value-2 {
+  position: relative;
+  width: fit-content;
+  font-family: "Poppins-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #000000;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: 25.2px;
+  white-space: nowrap;
+}
+
+.iphone .value-wrapper {
+  height: 57px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  margin-top: -1px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 10px;
+  padding: 10px 16px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.iphone .text-wrapper-10 {
+  margin-left: 28px;
+  width: 107px;
+  height: 19px;
+  margin-top: 13px;
+  font-family: "Poppins-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #000000;
+  font-size: 15px;
+  letter-spacing: 0;
+  line-height: 18.9px;
+  white-space: nowrap;
+}
+
+.iphone .jumlah {
+  height: 57px;
+  width: 325px;
+  align-self: center;
+  position: relative;
+  margin-top: 3px;
+  overflow: hidden;
+}
+
+.iphone .tamu {
+  display: flex;
+  width: 98.46%;
+  height: 100%;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 16px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-color: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.iphone .div-wrapper {
+  width: 98.46%;
+  height: 100%;
+  position: absolute;
+  top: 128.07%;
+  left: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 10px;
+  padding: 10px 16px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.iphone .value-3 {
+  width: 98.46%;
+  height: 100%;
+  position: absolute;
+  top: 226.32%;
+  left: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 10px;
+  padding: 10px 16px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.iphone .value-4 {
+  width: 98.46%;
+  height: 100%;
+  position: absolute;
+  top: 324.56%;
+  left: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 10px;
+  padding: 10px 16px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.iphone .value-5 {
+  width: 98.46%;
+  height: 100%;
+  position: absolute;
+  top: 422.81%;
+  left: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 10px;
+  padding: 10px 16px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.iphone .value-6 {
+  width: 98.46%;
+  height: 100%;
+  position: absolute;
+  top: 521.05%;
+  left: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 10px;
+  padding: 10px 16px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.iphone .kirim {
+  display: flex;
+  margin-left: 1px;
+  height: 50px;
+  width: 300px;
+  align-self: center;
+  position: relative;
+  margin-top: 35px;
+  align-items: center;
+  justify-content: space-around;
+  gap: 10px;
+  padding: 8px 10px;
+  background-color: #400b09;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.iphone .text-wrapper-11 {
+  position: relative;
+  flex: 1;
+  font-family: "Poppins-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #ffffff;
+  font-size: 20px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 25.2px;
+}
+
+.iphone .closing {
+  position: relative;
+  width: 390px;
+  height: 400px;
+}
+
+.iphone .terima-kasih-telah {
+  position: absolute;
+  top: calc(50.00% - 115px);
+  left: calc(50.00% - 150px);
+  width: 300px;
+  font-family: "Poppins-Bold", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 18px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 22.7px;
+}
+
+.iphone .span {
+  font-weight: 700;
+}
+
+.iphone .text-wrapper-12 {
+  font-family: "Poppins-Regular", Helvetica;
+}
