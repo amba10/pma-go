@@ -1,26 +1,176 @@
-
-    <!DOCTYPE html>
-<html>
+<!DOCTYPE html>
+<html lang="id">
 <head>
-<meta name="viewport" content="width=device-width, initial-scale=1"/>
-<meta charset="utf-8" />
-<link rel="stylesheet" href="globals.css">
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
-   <div data-layer="Opening" class="Opening" style="width: 390px; height: 844px; position: relative; background: #800020; overflow: hidden">
-  <div data-svg-wrapper data-layer="red kiri" class="RedKiri" style="left: -65px; top: -65px; position: absolute">
-    <svg width="195" height="844" viewBox="0 0 195 844" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <path d="M195 421.754L0 843.509L0 0L195 421.754Z" fill="#9D1F1F"/>
-    </svg>
-  </div>
-  <div data-svg-wrapper data-layer="green" class="Green" style="left: 195px; top: -65px; position: absolute">
-    <svg width="195" height="844" viewBox="0 0 195 844" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <path d="M0 421.754L195 0L195 843.509L0 421.754Z" fill="#0B9214"/>
-    </svg>
-  </div>
-</div>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    
+  <title>Grand Opening | Papua Montessori Academy</title>
+
+    <link rel="stylesheet" href="globals.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=2">
+</head>
+
+<body>
+
+  <main id="invitation">
+
+    <section class="hero">
+      <h1>Papua Montessori Academy</h1>
+      <h2>Grand Opening</h2>
+      <p>Sebuah Awal yang Indah</p>
+    </section>
+
+    <section class="event-details">
+
+      <h2>Menuju Hari Istimewa</h2>
+
+      <div class="countdown">
+
+        <div class="countdown-item">
+          <span id="days">00</span>
+          <small>HARI</small>
+        </div>
+
+        <div class="countdown-item">
+          <span id="hours">00</span>
+          <small>JAM</small>
+        </div>
+
+        <div class="countdown-item">
+          <span id="minutes">00</span>
+          <small>MENIT</small>
+        </div>
+
+        <div class="countdown-item">
+          <span id="seconds">00</span>
+          <small>DETIK</small>
+        </div>
+
+      </div>
+
+      <p id="countdown-message"></p>
+
+      <h3>19 Desember 2026</h3>
+      <p>15.00–19.00 WIT</p>
+
+    </section>
+
+<!-- LOCATION SECTION -->
+<section class="location-section">
+
+  <h2>Temukan Kami</h2>
+
+  <p class="location-description">
+    Kami menantikan kehadiran Anda
+    di hari istimewa ini.
+  </p>
+
+  <div class="map-container">
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d63771.11309937017!2d140.69584244495502!3d-2.6052219797968017!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x686c5d00243ec2c7%3A0x7a1e4bbea3e9449a!2sPapua%20Montessori%20Academy%20Holtekam%20Jayapura!5e0!3m2!1sen!2sid!4v1796192378098!5m2!1sen!2sid"
+      width="100%"
+      height="350"
+      style="border:0;"
+      allowfullscreen=""
+      loading="lazy"
+      referrerpolicy="strict-origin-when-cross-origin">
+    </iframe>
+  </div>
+
+  <a
+    href="https://www.google.com/maps/dir/?api=1&destination=Papua+Montessori+Academy+Holtekam+Jayapura"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="direction-button">
+    Petunjuk Arah
+  </a>
+
+</section>
+
+<!-- RSVP SECTION -->
+<section class="rsvp-section" id="rsvp">
+
+  <div class="rsvp-card" id="rsvp-form-container">
+
+    <form id="rsvpForm">
+
+      <!-- NAMA -->
+      <div class="form-group">
+        <label for="nama">Nama</label>
+        <input
+          type="text"
+          id="nama"
+          name="nama"
+          placeholder="Masukkan nama Anda"
+          required>
+      </div>
+
+      <!-- WHATSAPP -->
+      <div class="form-group">
+        <label for="whatsapp">Whatsapp</label>
+        <input
+          type="tel"
+          id="whatsapp"
+          name="whatsapp"
+          placeholder="Masukkan nomor Whatsapp Anda"
+          required>
+      </div>
+
+      <!-- KONFIRMASI KEHADIRAN -->
+      <div class="form-group">
+        <label for="kehadiran">Konfirmasi Kehadiran</label>
+        <select id="kehadiran" name="kehadiran" required>
+          <option value="" disabled selected>
+            Konfirmasi kehadiran
+          </option>
+          <option value="Hadir">Hadir</option>
+          <option value="Tidak Hadir">Tidak Hadir</option>
+        </select>
+      </div>
+
+      <!-- JUMLAH TAMU -->
+      <div class="form-group" id="jumlah-group">
+        <label for="jumlah">Jumlah Tamu</label>
+        <select id="jumlah" name="jumlah">
+          <option value="" disabled selected>
+            Jumlah tamu
+          </option>
+          <option value="1">1 Orang</option>
+          <option value="2">2 Orang</option>
+          <option value="3">3 Orang</option>
+          <option value="4">4 Orang</option>
+          <option value="5">5 Orang</option>
+        </select>
+      </div>
+
+      <!-- BUTTON -->
+      <button type="submit" id="submit-btn">
+        KIRIM KONFIRMASI
+      </button>
+
+    </form>
+
+  </div>
+
+  <!-- SUCCESS MESSAGE -->
+  <div class="rsvp-card success-card" id="rsvp-success"
+       style="display: none;">
+
+    <div class="success-message">
+      Terima Kasih!<br>
+      Konfirmasi kehadiran Anda
+      telah kami terima.
+    </div>
+
+  </div>
+
+</section>
+<!-- END RSVP SECTION -->
+
+  </main>
+
+  <script src="script.js"></script>
+
 </body>
 </html>
