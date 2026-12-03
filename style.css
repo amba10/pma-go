@@ -41,11 +41,30 @@ body {
 }
 
 /* HERO SECTION */
+
+/* ==============================
+   HERO SECTION - FULL SCREEN
+================================ */
+
 .hero {
-  background: var(--dark-brown);
-  color: var(--ivory);
-  padding: 90px 25px;
+  position: relative;
+
+  width: 100%;
+  min-height: 100vh;
+  min-height: 100svh;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  box-sizing: border-box;
+  padding: 60px 25px;
+
+  text-align: center;
+  overflow: hidden;
 }
+
 
 .hero h1 {
   font-family: 'Cormorant Garamond', serif;
