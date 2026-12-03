@@ -516,7 +516,7 @@ body.intro-active {
 /* Area klik pita */
 .ribbon-trigger {
   position: absolute;
-  top: 45%;
+  top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
 
