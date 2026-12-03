@@ -11,53 +11,41 @@
   <link rel="stylesheet" href="style.css?v=2">
 </head>
 
-<body class="intro-active">
+<body>
 
-  <!-- OPENING INVITATION -->
-  <section class="intro-screen" id="introScreen">
+ 
+<!-- OPENING INVITATION -->
+<section class="intro-screen" id="introScreen">
 
-    <div class="envelope-wrapper">
+  <div class="intro-background"></div>
 
-      <div class="envelope">
+  <div class="envelope-stage">
 
-        <!-- Bagian belakang amplop -->
-        <div class="envelope-back"></div>
+    <!-- Empat sisi amplop -->
+    <div class="envelope-panel panel-top"></div>
+    <div class="envelope-panel panel-bottom"></div>
+    <div class="envelope-panel panel-left"></div>
+    <div class="envelope-panel panel-right"></div>
 
-        <!-- Kertas undangan di dalam amplop -->
-        <div class="envelope-letter">
-          <div class="letter-content">
-            <span>PAPUA MONTESSORI ACADEMY</span>
-            <h2>Grand Opening</h2>
-            <div class="letter-line"></div>
-            <p>You're Invited</p>
-          </div>
-        </div>
+    <!-- Tulisan -->
+    <p class="open-title">OPEN INVITATION</p>
 
-        <!-- Lipatan depan amplop -->
-        <div class="envelope-front"></div>
-
-        <!-- Lipatan atas amplop -->
-        <div class="envelope-flap"></div>
-
-      </div>
-
-      <!-- Tombol pembuka -->
-      <button
-        type="button"
-        class="open-button"
-        id="openInvitation"
+    <!-- Pita yang bisa di-tap -->
+    <button
+      type="button"
+      class="ribbon-trigger"
+      id="openInvitation"
+      aria-label="Open invitation"
+    >
+      <img
+        src="assets/gold-ribbon.png"
+        alt=""
+        class="ribbon-art"
       >
-        OPEN INVITATION
-        <span>✦</span>
-      </button>
+    </button>
 
-    </div>
-
-    <p class="intro-caption">
-      A SPECIAL INVITATION FOR YOU
-    </p>
-
-  </section>
+  </div>
+</section>
 
    <main id="invitation">
 
