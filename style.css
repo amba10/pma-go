@@ -425,334 +425,194 @@ body {
 }
 
 
-/* =====================================
+/* ==============================
    OPENING INVITATION
-===================================== */
+================================ */
 
 body.intro-active {
-    overflow: hidden;
+  overflow: hidden;
 }
 
-/* FULL SCREEN */
-
+/* Layar opening */
 .intro-screen {
-    position: fixed;
-    inset: 0;
-    width: 100%;
-    height: 100vh;
-    height: 100dvh;
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100vh;
+  height: 100dvh;
+  z-index: 9999;
+  overflow: hidden;
+  isolation: isolate;
+}
 
-    background: #38231F;
+/* Background dasar */
+.intro-background {
+  position: absolute;
+  inset: 0;
+  background: #260604;
+  z-index: 0;
+  opacity: 1;
+  transition: opacity 1s ease 1s;
+}
 
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
+/* Area amplop */
+.envelope-stage {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
 
-    z-index: 9999;
-    overflow: hidden;
+/* Empat panel amplop */
+.envelope-panel {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  transition:
+    transform 1.15s cubic-bezier(.65, 0, .35, 1);
+}
 
+/* Bagian atas */
+.panel-top {
+  background: #310906;
+  clip-path: polygon(0 0, 100% 0, 50% 50%);
+}
+
+/* Bagian bawah */
+.panel-bottom {
+  background: #260604;
+  clip-path: polygon(0 100%, 100% 100%, 50% 50%);
+}
+
+/* Sisi kiri */
+.panel-left {
+  background: #3b0b08;
+  clip-path: polygon(0 0, 50% 50%, 0 100%);
+}
+
+/* Sisi kanan */
+.panel-right {
+  background: #4a100c;
+  clip-path: polygon(100% 0, 100% 100%, 50% 50%);
+}
+
+/* Judul di bagian atas */
+.open-title {
+  position: absolute;
+  top: 12%;
+  left: 0;
+  width: 100%;
+  z-index: 5;
+
+  margin: 0;
+  text-align: center;
+
+  color: #c5a15a;
+  font-family: 'Poppins', sans-serif;
+  font-size: clamp(14px, 4vw, 30px);
+  font-weight: 400;
+  letter-spacing: 0.22em;
+}
+
+/* Area klik pita */
+.ribbon-trigger {
+  position: absolute;
+  top: 45%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  width: 100%;
+  max-width: 1080px;
+  padding: 0;
+
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+  z-index: 10;
+
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Gambar pita */
+.ribbon-art {
+  display: block;
+  width: 100%;
+  height: auto;
+  pointer-events: none;
+  transform-origin: center center;
+}
+
+/* ==============================
+   ANIMATION: RIBBON FALLS
+================================ */
+
+.intro-screen.is-ribbon-falling .ribbon-art {
+  animation: ribbonFall 1.6s cubic-bezier(.55, .05, .75, .35) forwards;
+}
+
+@keyframes ribbonFall {
+  0% {
+    transform: translateY(0) rotate(0deg);
     opacity: 1;
-    visibility: visible;
+  }
 
-    transition:
-        opacity 0.8s ease,
-        visibility 0.8s ease;
-}
+  20% {
+    transform: translateY(-15px) rotate(-5deg);
+  }
 
-/* ENVELOPE WRAPPER */
+  45% {
+    transform: translateY(45px) rotate(9deg);
+  }
 
-.envelope-wrapper {
-    position: relative;
+  70% {
+    transform: translateY(180px) rotate(-13deg);
+  }
 
-    width: min(82vw, 360px);
-    aspect-ratio: 1.48;
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    perspective: 1000px;
-}
-
-/* ENVELOPE BASE */
-
-.envelope {
-    position: relative;
-
-    width: 100%;
-    height: 100%;
-
-    transform-style: preserve-3d;
-}
-
-/* ENVELOPE BACK */
-
-.envelope-back {
-    position: absolute;
-    inset: 0;
-
-    background: #8D3543;
-
-    border: 1px solid #C5A15A;
-
-    border-radius: 5px;
-
-    z-index: 1;
-}
-
-/* LETTER INSIDE */
-
-.envelope-letter {
-    position: absolute;
-
-    width: 84%;
-    height: 88%;
-
-    left: 8%;
-    top: 2%;
-
-    background: #F2E9DA;
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    z-index: 2;
-
-    transform: translateY(15%);
-
-    transition:
-        transform 1.2s ease 0.5s;
-}
-
-.letter-content {
-    text-align: center;
-    padding: 15px;
-    color: #641E2D;
-}
-
-.letter-content span {
-    font-size: 8px;
-    letter-spacing: 2px;
-    font-weight: 600;
-}
-
-.letter-content h2 {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 28px;
-    margin: 10px 0;
-}
-
-.letter-content p {
-    font-size: 11px;
-    letter-spacing: 2px;
-}
-
-.letter-line {
-    width: 45px;
-    height: 1px;
-    background: #C5A15A;
-    margin: 10px auto;
-}
-
-/* FRONT FOLD */
-
-.envelope-front {
-    position: absolute;
-    inset: 0;
-
-    background: #641E2D;
-
-    clip-path: polygon(
-        0 0,
-        50% 55%,
-        100% 0,
-        100% 100%,
-        0 100%
-    );
-
-    border-radius: 5px;
-
-    z-index: 4;
-}
-
-/* TOP FLAP */
-
-.envelope-flap {
-    position: absolute;
-
-    top: 0;
-    left: 0;
-
-    width: 100%;
-    height: 55%;
-
-    background: #A64B58;
-
-    clip-path: polygon(
-        0 0,
-        100% 0,
-        50% 100%
-    );
-
-    transform-origin: top center;
-
-    transform: rotateX(0deg);
-
-    backface-visibility: hidden;
-    -webkit-backface-visibility: hidden;
-
-    transition:
-        transform 1s cubic-bezier(.65, 0, .35, 1);
-
-    z-index: 5;
-}
-
-/* OPEN BUTTON */
-
-.open-button {
-    position: absolute;
-
-    top: 70%;
-    left: 50%;
-
-    transform: translate(-50%, -50%);
-
-    z-index: 10;
-
-    padding: 13px 24px;
-
-    background: #38231F;
-
-    color: #F2E9DA;
-
-    border: 1px solid #C5A15A;
-    border-radius: 3px;
-
-    font-family: 'Poppins', sans-serif;
-    font-size: 11px;
-    font-weight: 500;
-
-    letter-spacing: 2px;
-
-    cursor: pointer;
-
-    white-space: nowrap;
-
-    transition:
-        opacity 0.4s ease,
-        transform 0.4s ease,
-        background 0.3s ease;
-}
-
-.open-button span {
-    color: #C5A15A;
-    margin-left: 7px;
-}
-
-.open-button:hover {
-    background: #641E2D;
-}
-
-/* INTRO CAPTION */
-
-.intro-caption {
-    position: absolute;
-
-    bottom: 8%;
-
-    color: #C5A15A;
-
-    font-size: 9px;
-    letter-spacing: 3px;
-
-    text-align: center;
-}
-
-/* =====================================
-   OPENING ANIMATION
-===================================== */
-
-/* Open top flap */
-
-.intro-screen.is-opening .envelope-flap {
-    transform: rotateX(180deg);
-}
-
-/* Letter rises */
-
-.intro-screen.is-opening .envelope-letter {
-    transform: translateY(-18%);
-}
-
-/* Button disappears */
-
-.intro-screen.is-opening .open-button {
+  100% {
+    transform: translateY(120vh) rotate(24deg);
     opacity: 0;
-    pointer-events: none;
-
-    transform: translate(-50%, -70%);
+  }
 }
 
-/* Envelope disappears after opening */
+/* ==============================
+   ANIMATION: ENVELOPE OPENS
+================================ */
 
-.intro-screen.is-leaving {
-    opacity: 0;
-    visibility: hidden;
-    pointer-events: none;
+.intro-screen.is-envelope-opening .panel-top {
+  transform: translateY(-110%);
 }
 
-/* =====================================
-   MOBILE RESPONSIVE
-===================================== */
-
-@media (max-width: 480px) {
-
-    .envelope-wrapper {
-        width: 82vw;
-        max-width: 340px;
-    }
-
-    .open-button {
-        font-size: 10px;
-        padding: 12px 20px;
-    }
-
-    .intro-caption {
-        font-size: 8px;
-        letter-spacing: 2px;
-    }
+.intro-screen.is-envelope-opening .panel-bottom {
+  transform: translateY(110%);
 }
 
-/* ACCESSIBILITY */
+.intro-screen.is-envelope-opening .panel-left {
+  transform: translateX(-110%);
+}
 
+.intro-screen.is-envelope-opening .panel-right {
+  transform: translateX(110%);
+}
+
+/* Background ikut menghilang */
+.intro-screen.is-envelope-opening .intro-background {
+  opacity: 0;
+}
+
+/* Judul ikut menghilang */
+.intro-screen.is-envelope-opening .open-title {
+  opacity: 0;
+  transition: opacity .4s ease;
+}
+
+/* Accessibility */
 @media (prefers-reduced-motion: reduce) {
+  .envelope-panel,
+  .intro-background,
+  .open-title {
+    transition-duration: .01ms;
+  }
 
-    .intro-screen,
-    .envelope-flap,
-    .envelope-letter,
-    .open-button {
-        transition-duration: 0.01ms !important;
-    }
-}
-
-.envelope-flap {
-    transform-style: preserve-3d;
-    backface-visibility: visible;
-}
-
-.envelope-flap::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-
-    background: #641E2D;
-
-    clip-path: inherit;
-
-    transform: rotateX(180deg);
-
-    backface-visibility: hidden;
-    -webkit-backface-visibility: hidden;
+  .intro-screen.is-ribbon-falling .ribbon-art {
+    animation-duration: .01ms;
+  }
 }
