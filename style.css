@@ -1517,6 +1517,49 @@ body.intro-active {
   font-weight: 600;
 }
 
+
+/* CLOSING SECTION REFINEMENT */
+
+.closing-section {
+  background:
+    radial-gradient(
+      ellipse at center,
+      #49302A 0%,
+      #38231F 75%,
+      #281713 100%
+    );
+}
+
+.closing-ornament {
+  font-size: 19px;
+  margin-bottom: 22px;
+}
+
+.closing-eyebrow {
+  font-size: 8px;
+  letter-spacing: 3.5px;
+  margin-bottom: 15px;
+}
+
+.closing-content h2 {
+  font-size: clamp(32px, 8vw, 43px);
+  line-height: 1.15;
+}
+
+.closing-divider {
+  width: 60px;
+  margin: 32px auto;
+}
+
+.closing-message {
+  line-height: 2;
+}
+
+.closing-signature {
+  margin-top: 38px;
+}
+
+
 /* Mobile */
 @media (max-width: 480px) {
   .closing-section {
