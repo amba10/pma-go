@@ -174,47 +174,116 @@ body {
 }
 
 /* timeline */
+
+/* =========================
+   RUNDOWN SECTION
+========================= */
+
 .rundown-section {
   position: relative;
-  background: #fff7ec;
-  padding: 80px 35px 140px;
+  width: 100%;
+
+  background: var(--burgundy);
+
+  padding: 50px 0 0;
+
+  box-sizing: border-box;
   overflow: hidden;
 }
+
+
+/* =========================
+   ARCH PANEL
+========================= */
+
+.rundown-panel {
+  position: relative;
+
+  width: 82%;
+  max-width: 450px;
+
+  min-height: 850px;
+
+  margin: 0 auto;
+
+  background: #fff7ec;
+
+  border: 2px solid #c9a34a;
+
+  border-radius: 50% 50% 0 0 /
+                 180px 180px 0 0;
+
+  box-sizing: border-box;
+
+  padding: 65px 30px 200px;
+
+  z-index: 1;
+}
+
+
+/* =========================
+   RUNDOWN CONTENT
+========================= */
 
 .rundown-content {
   position: relative;
   z-index: 1;
-  max-width: 400px;
-  margin: auto;
 }
+
+.rundown-content h2 {
+  font-family: 'Poppins', sans-serif;
+
+  font-size: 30px;
+  font-weight: 400;
+
+  color: var(--burgundy);
+
+  text-align: center;
+
+  margin: 0 0 55px;
+}
+
+
+/* =========================
+   VERTICAL TIMELINE
+========================= */
 
 .timeline {
   position: relative;
-  margin-top: 45px;
+
   padding-left: 35px;
+
+  text-align: left;
 }
 
-/* Garis vertikal */
+/* Vertical Line */
 .timeline::before {
   content: "";
+
   position: absolute;
+
   left: 5px;
   top: 5px;
   bottom: 5px;
+
   width: 1px;
-  background: #8b7770;
+
+  background: #9b817b;
 }
 
-/* Setiap kegiatan */
+/* Timeline Item */
 .timeline-item {
   position: relative;
-  padding-bottom: 55px;
+
+  padding-bottom: 45px;
 }
 
-/* Titik timeline */
+/* Timeline Dot */
 .timeline-item::before {
   content: "";
+
   position: absolute;
+
   left: -34px;
   top: 6px;
 
@@ -222,26 +291,100 @@ body {
   height: 10px;
 
   background: var(--burgundy);
+
   border-radius: 50%;
 }
 
-/* Jam */
+/* Time */
 .timeline-time {
   display: block;
-  font-size: 20px;
+
+  font-family: 'Poppins', sans-serif;
+
+  font-size: 18px;
   font-weight: 600;
+
   color: var(--burgundy);
 }
 
-/* Nama kegiatan */
+/* Activity */
 .timeline-item p {
-  margin: 7px 0 0;
-  font-size: 15px;
+  font-family: 'Poppins', sans-serif;
+
+  font-size: 14px;
   font-weight: 500;
-  text-transform: uppercase;
-  letter-spacing: 0.5px;
+
   color: var(--burgundy);
+
+  text-transform: uppercase;
+
+  letter-spacing: 0.4px;
+
+  margin: 7px 0 0;
 }
+
+
+/* =========================
+   BOTTOM CURTAIN
+========================= */
+
+.rundown-curtain {
+  position: absolute;
+
+  bottom: 0;
+  left: 0;
+
+  width: 100%;
+  height: auto;
+
+  display: block;
+
+  z-index: 2;
+
+  pointer-events: none;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 480px) {
+
+  .rundown-section {
+    padding-top: 35px;
+  }
+
+  .rundown-panel {
+    width: 88%;
+
+    min-height: 780px;
+
+    border-radius: 50% 50% 0 0 /
+                   145px 145px 0 0;
+
+    padding: 55px 25px 180px;
+  }
+
+  .rundown-content h2 {
+    font-size: 26px;
+    margin-bottom: 45px;
+  }
+
+  .timeline-item {
+    padding-bottom: 38px;
+  }
+
+  .timeline-time {
+    font-size: 17px;
+  }
+
+  .timeline-item p {
+    font-size: 13px;
+  }
+
+}
+
 
 /* MOBILE RESPONSIVE */
 @media (max-width: 480px) {
