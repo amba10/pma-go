@@ -1237,6 +1237,72 @@ body {
 }
 
 
+/* =================================
+   RSVP SUCCESS - FULL SCREEN OVERLAY
+================================= */
+
+#rsvp-success {
+  position: fixed !important;
+  inset: 0;
+
+  z-index: 10000;
+
+  width: 100%;
+  max-width: none;
+  height: 100vh;
+  height: 100dvh;
+  min-height: 100dvh;
+
+  margin: 0;
+  padding: 25px;
+
+  box-sizing: border-box;
+
+  display: none;
+  align-items: center;
+  justify-content: center;
+
+  background:
+    radial-gradient(
+      ellipse at center,
+      #641E2D 0%,
+      #3B0D18 75%,
+      #260D12 100%
+    );
+
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+#rsvp-success .success-message {
+  width: 100%;
+  max-width: 420px;
+  min-height: 280px;
+
+  padding: 35px 25px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  box-sizing: border-box;
+
+  background: rgba(242,233,218,0.06);
+  border: 1px solid var(--gold);
+  border-radius: 5px;
+
+  color: var(--ivory);
+
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(25px, 7vw, 34px);
+  font-weight: 500;
+  line-height: 1.5;
+  text-align: center;
+}
+
+
+
 /* ==============================
    OPENING INVITATION
 ================================ */
