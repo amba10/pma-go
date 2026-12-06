@@ -964,34 +964,77 @@ body {
 }
 
 
+
 /* =================================
-   RSVP SECTION
+   RSVP SECTION - LUXURY REDESIGN
 ================================= */
 
 .rsvp-section {
-  background: #3B0D0B;
-  padding: 30px 16px;
+  position: relative;
+  width: 100%;
+  padding: 65px 20px;
+  box-sizing: border-box;
+
   display: flex;
   justify-content: center;
   align-items: center;
+
+  background:
+    radial-gradient(
+      ellipse at center,
+      #641E2D 0%,
+      #3B0D18 100%
+    );
 }
 
 /* RSVP CARD */
 
 .rsvp-card {
+  position: relative;
   width: 100%;
-  max-width: 420px;
-  min-height: 590px;
-  background: #FFCC91;
-  border-radius: 28px;
-  padding: 50px 18px;
+  max-width: 430px;
+  min-height: 0;
+
+  padding: 48px 25px;
+
   display: flex;
   flex-direction: column;
   justify-content: center;
+
+  background: #F2E9DA;
+  border: 1px solid #C5A15A;
+  border-radius: 5px;
+
+  box-shadow:
+    0 12px 35px rgba(0,0,0,0.18);
 }
 
+/* TITLE */
+
+.rsvp-card h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 36px;
+  font-weight: 600;
+  line-height: 1.1;
+  color: var(--burgundy);
+  text-align: center;
+  margin: 0 0 15px;
+}
+
+/* DESCRIPTION */
+
+.rsvp-card > p {
+  font-family: 'Poppins', sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.8;
+  color: var(--dark-brown);
+  text-align: center;
+  margin: 0 0 30px;
+}
 
 /* FORM */
+
 #rsvpForm {
   width: 100%;
 }
@@ -1000,90 +1043,112 @@ body {
   display: flex;
   flex-direction: column;
   align-items: stretch;
-  margin-bottom: 16px;
+  margin-bottom: 20px;
 }
+
+/* LABEL */
 
 .form-group label {
   display: block;
   width: 100%;
   text-align: left;
+
   font-family: 'Poppins', sans-serif;
-  font-size: 14px;
+  font-size: 12px;
   font-weight: 600;
-  color: #1F100D;
-  margin-bottom: 7px;
+  letter-spacing: 0.3px;
+
+  color: var(--dark-brown);
+  margin-bottom: 8px;
   padding-left: 2px;
 }
 
 /* INPUT AND SELECT */
+
 .form-group input,
 .form-group select {
   width: 100%;
-  height: 54px;
-  background-color: #FFFFFF;
-  border: none;
-  border-radius: 13px;
-  padding: 0 16px;
+  height: 51px;
+
+  background-color: #FFFCF6;
+  border: 1px solid rgba(197,161,90,0.65);
+  border-radius: 4px;
+
+  padding: 0 15px;
+
   font-family: 'Poppins', sans-serif;
-  font-size: 15px;
-  color: #38231F;
+  font-size: 13px;
+  color: var(--dark-brown);
+
   outline: none;
 }
 
 .form-group input::placeholder {
-  color: #999999;
-  font-size: 14px;
+  color: #A69A8B;
+  font-size: 12px;
 }
 
-/* CUSTOM DROPDOWN ARROW */
+/* DROPDOWN */
+
 .form-group select {
   appearance: none;
   -webkit-appearance: none;
   -moz-appearance: none;
 
-  padding-left: 16px;
-  padding-right: 45px;
+  padding-right: 42px;
 
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='%2338231F' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='%23641E2D' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
 
   background-repeat: no-repeat;
-  background-position: right 18px center;
-  background-size: 17px;
+  background-position: right 15px center;
+  background-size: 16px;
+
   cursor: pointer;
 }
 
-/* DROPDOWN OPTIONS */
 .form-group select option {
   font-family: 'Poppins', sans-serif;
-  font-size: 16px;
+  font-size: 14px;
   padding: 12px;
 }
 
+/* FOCUS */
+
 .form-group input:focus,
 .form-group select:focus {
-  outline: 1px solid #C5A15A;
+  border-color: var(--gold);
+  box-shadow: 0 0 0 2px rgba(197,161,90,0.15);
 }
 
 /* SUBMIT BUTTON */
 
 #submit-btn {
   width: 100%;
-  min-height: 46px;
-  margin-top: 18px;
-  background: #3B0D0B;
-  color: #FFFFFF;
-  border: none;
-  border-radius: 11px;
+  min-height: 52px;
+  margin-top: 12px;
+
+  background: linear-gradient(
+    120deg,
+    #762738,
+    #4A101E
+  );
+
+  color: var(--ivory);
+  border: 1px solid var(--gold);
+  border-radius: 4px;
+
   font-family: 'Poppins', sans-serif;
-  font-size: 14px;
+  font-size: 12px;
   font-weight: 600;
-  letter-spacing: 0.3px;
+  letter-spacing: 1px;
+
   cursor: pointer;
-  transition: background 0.3s ease;
+  transition: all 0.3s ease;
 }
 
 #submit-btn:hover {
-  background: #641E2D;
+  background: var(--dark-brown);
+  color: #E8CB8D;
 }
 
 #submit-btn:disabled {
@@ -1101,44 +1166,70 @@ body {
 
 .success-message {
   width: 100%;
-  min-height: 290px;
-  background: #3B0D0B;
-  border-radius: 11px;
-  color: #FFFFFF;
+  min-height: 250px;
+
+  background: var(--burgundy);
+  border: 1px solid var(--gold);
+  border-radius: 4px;
+
+  color: var(--ivory);
+
   display: flex;
   justify-content: center;
   align-items: center;
+
   padding: 25px;
-  font-family: 'Poppins', sans-serif;
-  font-size: 16px;
-  font-weight: 600;
+
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 25px;
+  font-weight: 500;
   line-height: 1.5;
+  text-align: center;
 }
 
-/* MOBILE RESPONSIVE */
+/* MOBILE */
 
 @media (max-width: 480px) {
 
   .rsvp-section {
-    padding: 20px 15px;
+    padding: 55px 20px;
   }
 
   .rsvp-card {
-    min-height: 590px;
-    padding: 45px 18px;
-    border-radius: 25px;
+    padding: 42px 22px;
+  }
+
+  .rsvp-card h1 {
+    font-size: 33px;
+  }
+
+  .rsvp-card > p {
+    font-size: 11px;
+    margin-bottom: 27px;
+  }
+
+  .form-group {
+    margin-bottom: 18px;
   }
 
   .form-group input,
   .form-group select {
     height: 50px;
+    font-size: 12px;
+  }
+
+  #submit-btn {
+    min-height: 50px;
+    font-size: 11px;
   }
 
   .success-message {
-    min-height: 290px;
-    font-size: 15px;
+    min-height: 240px;
+    font-size: 23px;
   }
+
 }
+
 
 /* Hide RSVP fields when not needed */
 [hidden] {
