@@ -144,8 +144,7 @@ document.addEventListener("DOMContentLoaded", function () {
         mode: "no-cors"
       });
 
-      formContainer.style.display = "none";
-      successMessage.style.display = "block";
+     successMessage.style.display = "flex";
 
     } catch (error) {
       alert("Konfirmasi gagal dikirim. Silakan periksa koneksi internet dan coba lagi.");
