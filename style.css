@@ -91,6 +91,20 @@ body {
   color: var(--ivory);
 }
 
+  .curtain {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+    height: auto;
+
+    display: block;
+    z-index: 3;
+
+    pointer-events: none;
+}
+
 /* EVENT DETAILS */
 .event-details {
   padding: 55px 25px;
