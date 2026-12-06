@@ -296,306 +296,271 @@ body {
 
 
 /* EVENT DETAILS */
+
+/* =================================
+   EVENT DETAILS - LUXURY REDESIGN
+================================= */
+
 .event-details {
-  padding: 55px 25px;
-}
-
-.event-details h2 {
-  font-family: 'Cormorant Garamond', serif;
-  font-size: 32px;
-  color: var(--burgundy);
-  margin-bottom: 25px;
-}
-
-/* COUNTDOWN */
-.countdown {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 10px;
-  margin-bottom: 25px;
-}
-
-.countdown-item {
-  background: var(--dark-brown);
-  border: 1px solid var(--gold);
-  padding: 15px 5px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  min-width: 0;
-}
-
-.countdown-item span {
-  font-family: 'Cormorant Garamond', serif;
-  font-size: 36px;
-  font-weight: 600;
-  color: var(--gold);
-  line-height: 1.2;
-  font-variant-numeric: tabular-nums;
-}
-
-.countdown-item small {
-  font-size: 10px;
-  letter-spacing: 1px;
-  color: var(--ivory);
-  margin-top: 8px;
-}
-
-/* EVENT DATE */
-#countdown-message {
-  color: var(--burgundy);
-  font-size: 13px;
-  margin-bottom: 15px;
-}
-
-.event-details h3 {
-  font-family: 'Cormorant Garamond', serif;
-  font-size: 27px;
-  color: var(--burgundy);
-  margin-top: 25px;
-}
-
-.event-details > p:last-child {
-  font-size: 14px;
-  color: var(--dark-brown);
-  margin-top: 5px;
-}
-
-/* timeline */
-
-/* =========================
-   RUNDOWN SECTION
-========================= */
-
-.rundown-section {
   position: relative;
+
   width: 100%;
 
-  background: var(--burgundy);
-
-  padding: 50px 0 0;
+  padding: 65px 22px 75px;
 
   box-sizing: border-box;
+
+  background:
+    radial-gradient(
+      ellipse at center,
+      #FFF9EF 0%,
+      #F2E9DA 80%
+    );
+
+  text-align: center;
+
   overflow: hidden;
 }
 
 
-/* =========================
-   ARCH PANEL
-========================= */
+/* CONTENT */
 
-.rundown-panel {
+.event-details-content {
   position: relative;
 
-  width: 82%;
-  max-width: 450px;
-
-  min-height: 850px;
-
-  margin: 0 auto;
-
-  background: #fff7ec;
-
-  border: 2px solid #c9a34a;
-
-  border-radius: 50% 50% 0 0 /
-                 180px 180px 0 0;
-
-  box-sizing: border-box;
-
-  padding: 65px 30px 200px;
-
   z-index: 1;
+
+  width: 100%;
+  max-width: 430px;
+
+  margin: auto;
 }
 
 
-/* =========================
-   RUNDOWN CONTENT
-========================= */
+/* EYEBROW */
 
-.rundown-content {
-  position: relative;
-  z-index: 1;
-}
-
-.rundown-content h2 {
+.event-eyebrow {
   font-family: 'Poppins', sans-serif;
 
-  font-size: 30px;
+  font-size: 9px;
+  font-weight: 500;
+
+  letter-spacing: 3px;
+
+  color: #A17B43;
+
+  margin: 0 0 20px;
+}
+
+
+/* DIVIDER */
+
+.event-divider {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 12px;
+
+  margin-bottom: 30px;
+
+  color: var(--gold);
+}
+
+.event-divider span {
+  width: 35px;
+  height: 1px;
+
+  background: var(--gold);
+}
+
+.event-divider i {
+  font-style: normal;
+  font-size: 13px;
+}
+
+
+/* COUNTDOWN GRID */
+
+.countdown {
+  display: grid;
+
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+
+  gap: 9px;
+
+  margin: 0 auto 22px;
+}
+
+
+/* COUNTDOWN CARD */
+
+.countdown-item {
+  position: relative;
+
+  min-width: 0;
+
+  min-height: 105px;
+
+  background: linear-gradient(
+    145deg,
+    #762738,
+    #4A101E
+  );
+
+  border: 1px solid var(--gold);
+
+  border-radius: 7px;
+
+  padding: 13px 3px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+
+  box-shadow:
+    0 5px 12px rgba(56,35,31,0.12);
+}
+
+
+/* COUNTDOWN NUMBERS */
+
+.countdown-item span {
+  font-family: 'Cormorant Garamond', serif;
+
+  font-size: 38px;
+
+  font-weight: 600;
+
+  line-height: 1.1;
+
+  color: #E8CB8D;
+
+  font-variant-numeric: tabular-nums;
+}
+
+
+/* COUNTDOWN LABEL */
+
+.countdown-item small {
+  font-family: 'Poppins', sans-serif;
+
+  font-size: 8px;
+
   font-weight: 400;
+
+  letter-spacing: 1.5px;
+
+  color: var(--ivory);
+
+  margin-top: 8px;
+}
+
+
+/* COUNTDOWN MESSAGE */
+
+#countdown-message {
+  font-family: 'Cormorant Garamond', serif;
+
+  font-size: 17px;
+
+  font-style: italic;
 
   color: var(--burgundy);
 
-  text-align: center;
-
-  margin: 0 0 55px;
+  margin: 0 0 35px;
 }
 
 
-/* =========================
-   VERTICAL TIMELINE
-========================= */
+/* CELEBRATION DETAILS */
 
-.timeline {
+.celebration-details {
   position: relative;
 
-  padding-left: 35px;
-
-  text-align: left;
+  padding: 5px 10px 0;
 }
 
-/* Vertical Line */
-.timeline::before {
-  content: "";
 
-  position: absolute;
+/* CELEBRATION TITLE */
 
-  left: 5px;
-  top: 5px;
-  bottom: 5px;
+.celebration-eyebrow {
+  font-family: 'Cormorant Garamond', serif;
 
-  width: 1px;
+  font-size: 20px;
 
-  background: #9b817b;
+  font-style: italic;
+
+  color: var(--burgundy);
+
+  margin: 0;
 }
 
-/* Timeline Item */
-.timeline-item {
-  position: relative;
 
-  padding-bottom: 45px;
+/* DIVIDER */
+
+.celebration-divider {
+  width: 45px;
+  height: 1px;
+
+  background: var(--gold);
+
+  margin: 12px auto 15px;
 }
 
-/* Timeline Dot */
-.timeline-item::before {
-  content: "";
 
-  position: absolute;
+/* EVENT DATE */
 
-  left: -34px;
-  top: 6px;
+.celebration-details h2 {
+  font-family: 'Cormorant Garamond', serif;
 
-  width: 10px;
-  height: 10px;
+  font-size: clamp(27px, 7vw, 34px);
 
-  background: var(--burgundy);
-
-  border-radius: 50%;
-}
-
-/* Time */
-.timeline-time {
-  display: block;
-
-  font-family: 'Poppins', sans-serif;
-
-  font-size: 18px;
   font-weight: 600;
 
   color: var(--burgundy);
+
+  margin: 0;
 }
 
-/* Activity */
-.timeline-item p {
+
+/* EVENT TIME */
+
+.celebration-time {
   font-family: 'Poppins', sans-serif;
 
-  font-size: 14px;
-  font-weight: 500;
+  font-size: 13px;
 
-  color: var(--burgundy);
+  font-weight: 400;
 
-  text-transform: uppercase;
+  letter-spacing: 1px;
 
-  letter-spacing: 0.4px;
+  color: var(--dark-brown);
 
-  margin: 7px 0 0;
+  margin: 10px 0 0;
 }
 
 
-/* =========================
-   BOTTOM CURTAIN
-========================= */
+/* BOTTOM ORNAMENT */
 
-.rundown-curtain {
-  position: absolute;
+.celebration-ornament {
+  color: var(--gold);
 
-  bottom: 0;
-  left: 0;
+  font-size: 18px;
 
-  width: 100%;
-  height: auto;
-
-  display: block;
-
-  z-index: 2;
-
-  pointer-events: none;
-}
-
-
-/* =========================
-   RESPONSIVE
-========================= */
-
-@media (max-width: 480px) {
-
-  .rundown-section {
-    padding-top: 35px;
-  }
-
-  .rundown-panel {
-    width: 88%;
-
-    min-height: 780px;
-
-    border-radius: 50% 50% 0 0 /
-                   145px 145px 0 0;
-
-    padding: 55px 25px 180px;
-  }
-
-  .rundown-content h2 {
-    font-size: 26px;
-    margin-bottom: 45px;
-  }
-
-  .timeline-item {
-    padding-bottom: 38px;
-  }
-
-  .timeline-time {
-    font-size: 17px;
-  }
-
-  .timeline-item p {
-    font-size: 13px;
-  }
-
+  margin-top: 22px;
 }
 
 
 /* MOBILE RESPONSIVE */
+
 @media (max-width: 480px) {
 
-  .hero {
-    padding: 75px 20px;
-  }
-
-  .hero h1 {
-    font-size: 34px;
-  }
-
-  .hero h2 {
-    font-size: 28px;
-  }
-
   .event-details {
-    padding: 45px 18px;
-  }
-
-  .event-details h2 {
-    font-size: 28px;
+    padding: 55px 18px 65px;
   }
 
   .countdown {
@@ -603,18 +568,30 @@ body {
   }
 
   .countdown-item {
-    padding: 12px 3px;
+    min-height: 90px;
+    padding: 10px 2px;
   }
 
   .countdown-item span {
-    font-size: 28px;
+    font-size: 31px;
   }
 
   .countdown-item small {
-    font-size: 8px;
-    letter-spacing: 0.5px;
+    font-size: 7px;
+    letter-spacing: 1px;
   }
+
+  .event-eyebrow {
+    font-size: 8px;
+    letter-spacing: 2.5px;
+  }
+
+  .celebration-details h2 {
+    font-size: 29px;
+  }
+
 }
+
 
 /* LOCATION SECTION */
 
