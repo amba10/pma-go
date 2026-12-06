@@ -1164,82 +1164,192 @@ body.intro-active {
    OPENING MESSAGE - FULL PAGE
 ================================ */
 
+
+/* =================================
+   OPENING MESSAGE - LUXURY EDITORIAL
+================================= */
+
 .opening-message-section {
   position: relative;
   width: 100%;
 
-  min-height: 100vh;
   min-height: 100svh;
 
   box-sizing: border-box;
-  padding: 70px 30px;
+
+  padding: 85px 28px;
 
   display: flex;
   align-items: center;
   justify-content: center;
 
-  background: #F2E9DA;
-  color: #38231F;
+  background:
+    radial-gradient(
+      ellipse at 50% 50%,
+      #FFF9EF 0%,
+      #F2E9DA 75%
+    );
+
+  color: var(--dark-brown);
 
   text-align: center;
+  overflow: hidden;
 }
 
+
+/* SUBTLE GOLD LIGHT */
+
+.opening-message-section::before {
+  content: "";
+
+  position: absolute;
+
+  width: 280px;
+  height: 280px;
+
+  top: -140px;
+  left: 50%;
+
+  transform: translateX(-50%);
+
+  background: radial-gradient(
+    circle,
+    rgba(197,161,90,0.12),
+    transparent 70%
+  );
+
+  pointer-events: none;
+}
+
+
+/* CONTENT */
+
 .opening-message-content {
+  position: relative;
+  z-index: 1;
+
   width: 100%;
-  max-width: 460px;
+  max-width: 430px;
+
   margin: auto;
 }
 
+
+/* EYEBROW */
+
 .opening-message-eyebrow {
-  font-family: 'Cormorant Garamond', serif;
+  font-family: 'Poppins', sans-serif;
+
   font-size: 9px;
   font-weight: 500;
+
   letter-spacing: 3px;
+
   color: #A17B43;
+
   margin: 0 0 25px;
 }
 
+
+/* DIVIDER */
+
 .opening-message-divider {
-  width: 45px;
-  height: 1px;
-  background: #C5A15A;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 12px;
+
   margin: 0 auto 35px;
+
+  color: var(--gold);
 }
+
+.opening-message-divider span {
+  width: 35px;
+  height: 1px;
+
+  background: var(--gold);
+}
+
+.opening-message-divider i {
+  font-style: normal;
+  font-size: 13px;
+}
+
+
+/* PARAGRAPHS */
 
 .opening-message-text p {
- font-family: 'Poppins', sans-serif;
-  font-size: 21px;
-  line-height: 1.55;
-  font-weight: 500;
-  color: #38231F;
+  font-family: 'Poppins', sans-serif;
 
-  margin: 0 0 22px;
+  font-size: 14px;
+  line-height: 1.9;
+
+  font-weight: 400;
+
+  color: var(--dark-brown);
+
+  margin: 0 0 23px;
 }
 
+
+/* SIGNATURE */
+
 .bottom-divider {
-  margin: 35px auto 18px;
+  margin: 38px auto 20px;
 }
 
 .opening-message-signature {
   font-family: 'Cormorant Garamond', serif;
-  font-size: 18px;
+
+  font-size: 22px;
   font-style: italic;
+  font-weight: 500;
+
   color: #A17B43;
+
   margin: 0;
 }
 
-/* Mobile */
+
+/* MOBILE */
+
 @media (max-width: 480px) {
 
   .opening-message-section {
-    padding: 65px 27px;
+    min-height: auto;
+    padding: 75px 28px;
+  }
+
+  .opening-message-content {
+    max-width: 360px;
+  }
+
+  .opening-message-eyebrow {
+    font-size: 8px;
+    letter-spacing: 2.5px;
   }
 
   .opening-message-text p {
-    font-size: 19px;
-    line-height: 1.5;
+    font-size: 13px;
+    line-height: 1.85;
     margin-bottom: 20px;
   }
 
+  .opening-message-divider {
+    margin-bottom: 28px;
+  }
+
+  .bottom-divider {
+    margin-top: 30px;
+    margin-bottom: 18px;
+  }
+
+  .opening-message-signature {
+    font-size: 21px;
+  }
+
 }
+
 
