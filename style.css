@@ -592,6 +592,193 @@ body {
 
 }
 
+/* =================================
+   RUNDOWN SECTION
+================================= */
+
+.rundown-section {
+  position: relative;
+  width: 100%;
+  background: var(--burgundy);
+  padding: 50px 0 0;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+
+/* ARCH PANEL */
+
+.rundown-panel {
+  position: relative;
+
+  width: 82%;
+  max-width: 450px;
+  min-height: 850px;
+
+  margin: 0 auto;
+
+  background: #fff7ec;
+  border: 2px solid #c9a34a;
+
+  border-radius: 50% 50% 0 0 /
+                 180px 180px 0 0;
+
+  box-sizing: border-box;
+  padding: 65px 30px 200px;
+
+  z-index: 1;
+}
+
+
+/* RUNDOWN CONTENT */
+
+.rundown-content {
+  position: relative;
+  z-index: 1;
+}
+
+.rundown-content h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 32px;
+  font-weight: 600;
+  color: var(--burgundy);
+  text-align: center;
+  margin: 0 0 55px;
+}
+
+
+/* VERTICAL TIMELINE */
+
+.timeline {
+  position: relative;
+  padding-left: 35px;
+  text-align: left;
+}
+
+
+/* Vertical Line */
+
+.timeline::before {
+  content: "";
+
+  position: absolute;
+  left: 5px;
+  top: 5px;
+  bottom: 5px;
+
+  width: 1px;
+  background: #9b817b;
+}
+
+
+/* Timeline Item */
+
+.timeline-item {
+  position: relative;
+  padding-bottom: 45px;
+}
+
+
+/* Timeline Dot */
+
+.timeline-item::before {
+  content: "";
+
+  position: absolute;
+  left: -34px;
+  top: 6px;
+
+  width: 10px;
+  height: 10px;
+
+  background: var(--burgundy);
+  border-radius: 50%;
+}
+
+
+/* Time */
+
+.timeline-time {
+  display: block;
+
+  font-family: 'Poppins', sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+
+  color: var(--burgundy);
+}
+
+
+/* Activity */
+
+.timeline-item p {
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+
+  color: var(--burgundy);
+
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+
+  margin: 7px 0 0;
+}
+
+
+/* BOTTOM CURTAIN */
+
+.rundown-curtain {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+
+  width: 100%;
+  height: auto;
+
+  display: block;
+  z-index: 2;
+
+  pointer-events: none;
+}
+
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 480px) {
+
+  .rundown-section {
+    padding-top: 35px;
+  }
+
+  .rundown-panel {
+    width: 88%;
+    min-height: 780px;
+
+    border-radius: 50% 50% 0 0 /
+                   145px 145px 0 0;
+
+    padding: 55px 25px 180px;
+  }
+
+  .rundown-content h2 {
+    font-size: 28px;
+    margin-bottom: 45px;
+  }
+
+  .timeline-item {
+    padding-bottom: 38px;
+  }
+
+  .timeline-time {
+    font-size: 17px;
+  }
+
+  .timeline-item p {
+    font-size: 13px;
+  }
+
+}
+
 
 /* LOCATION SECTION */
 
