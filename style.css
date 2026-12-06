@@ -103,6 +103,9 @@ body {
     z-index: 3;
 
     pointer-events: none;
+
+    margin: 0;
+    padding: 0;
 }
 
 /* EVENT DETAILS */
