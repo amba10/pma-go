@@ -46,65 +46,254 @@ body {
    HERO SECTION - FULL SCREEN
 ================================ */
 
+
+/* =================================
+   HERO SECTION - LUXURY REDESIGN
+================================= */
+
 .hero {
   position: relative;
+
   width: 100%;
   min-height: 100vh;
   min-height: 100svh;
 
   display: flex;
-  flex-direction: column;
   align-items: center;
   justify-content: center;
 
   box-sizing: border-box;
-  padding: 60px 25px;
+
+  padding: 70px 25px 180px;
+
   text-align: center;
 
   overflow: hidden;
-  background: var(--burgundy);
+
+  background:
+    radial-gradient(
+      ellipse at 50% 45%,
+      #842D40 0%,
+      #641E2D 45%,
+      #3B0D18 100%
+    );
 }
 
 
-.hero h1 {
-  font-family: 'Cormorant Garamond', serif;
-  font-size: 42px;
-  font-weight: 600;
-  color: var(--gold);
-  line-height: 1.2;
+/* SUBTLE LIGHT EFFECT */
+
+.hero::before {
+  content: "";
+
+  position: absolute;
+
+  width: 350px;
+  height: 350px;
+
+  top: 15%;
+  left: 50%;
+
+  transform: translateX(-50%);
+
+  background: radial-gradient(
+    circle,
+    rgba(197, 161, 90, 0.13),
+    transparent 70%
+  );
+
+  pointer-events: none;
 }
 
-.hero h2 {
-  font-family: 'Cormorant Garamond', serif;
-  font-size: 32px;
+
+/* HERO CONTENT */
+
+.hero-content {
+  position: relative;
+
+  z-index: 2;
+
+  width: 100%;
+  max-width: 480px;
+
+  margin: auto;
+}
+
+
+/* EYEBROW */
+
+.hero-eyebrow {
+  font-family: 'Poppins', sans-serif;
+
+  font-size: 10px;
   font-weight: 400;
+
+  letter-spacing: 3px;
+
   color: var(--ivory);
-  margin-top: 12px;
+
+  margin: 0 0 22px;
 }
 
-.hero p {
-  font-size: 13px;
-  letter-spacing: 2px;
-  margin-top: 20px;
+
+/* ORNAMENT */
+
+.hero-ornament,
+.hero-bottom-ornament {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 12px;
+
+  color: var(--gold);
+}
+
+.hero-ornament span,
+.hero-bottom-ornament span {
+  width: 35px;
+  height: 1px;
+
+  background: var(--gold);
+}
+
+.hero-ornament i,
+.hero-bottom-ornament i {
+  font-size: 12px;
+  font-style: normal;
+}
+
+
+/* MAIN TITLE */
+
+.hero-title {
+  font-family: 'Cormorant Garamond', serif;
+
+  font-size: clamp(58px, 13vw, 86px);
+
+  font-weight: 600;
+
+  line-height: 0.85;
+
+  color: var(--gold);
+
+  margin: 25px 0;
+
+  background: linear-gradient(
+    120deg,
+    #B88B3D,
+    #F7E3A6,
+    #C5A15A,
+    #FFF0C2,
+    #B88B3D
+  );
+
+  -webkit-background-clip: text;
+  background-clip: text;
+
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-title span {
+  display: block;
+
+  font-style: italic;
+
+  margin-top: 8px;
+}
+
+
+/* SCHOOL NAME */
+
+.hero-school-name {
+  font-family: 'Cormorant Garamond', serif;
+
+  font-size: clamp(23px, 6vw, 32px);
+
+  font-weight: 500;
+
+  line-height: 1.2;
+
   color: var(--ivory);
+
+  margin: 25px 0 0;
 }
 
-  .curtain {
-    position: absolute;
-    bottom: 0;
-    left: 0;
 
-    width: 100%;
-    height: auto;
+/* TAGLINE */
 
-    display: block;
-    z-index: 3;
+.hero-tagline {
+  font-family: 'Cormorant Garamond', serif;
 
-    pointer-events: none;
+  font-size: 17px;
 
-    margin: 0;
-    padding: 0;
+  font-style: italic;
+
+  letter-spacing: 0.5px;
+
+  color: #E4C88F;
+
+  margin: 12px 0 0;
 }
+
+
+/* BOTTOM ORNAMENT */
+
+.hero-bottom-ornament {
+  margin-top: 30px;
+}
+
+
+/* CURTAIN */
+
+.curtain {
+  position: absolute;
+
+  bottom: 0;
+  left: 0;
+
+  width: 100%;
+  height: auto;
+
+  display: block;
+
+  z-index: 3;
+
+  pointer-events: none;
+
+  margin: 0;
+  padding: 0;
+}
+
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 480px) {
+
+  .hero {
+    min-height: 100svh;
+
+    padding: 65px 20px 150px;
+  }
+
+  .hero-eyebrow {
+    font-size: 9px;
+    letter-spacing: 2.5px;
+  }
+
+  .hero-title {
+    font-size: clamp(55px, 15vw, 70px);
+  }
+
+  .hero-school-name {
+    font-size: 25px;
+  }
+
+  .hero-tagline {
+    font-size: 15px;
+  }
+
+}
+
 
 /* EVENT DETAILS */
 .event-details {
