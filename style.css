@@ -48,7 +48,6 @@ body {
 
 .hero {
   position: relative;
-
   width: 100%;
   min-height: 100vh;
   min-height: 100svh;
@@ -60,11 +59,10 @@ body {
 
   box-sizing: border-box;
   padding: 60px 25px;
-
   text-align: center;
-  overflow: hidden;
 
-   background: var(--burgundy);
+  overflow: hidden;
+  background: var(--burgundy);
 }
 
 
