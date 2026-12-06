@@ -173,6 +173,76 @@ body {
   margin-top: 5px;
 }
 
+/* timeline */
+.rundown-section {
+  position: relative;
+  background: #fff7ec;
+  padding: 80px 35px 140px;
+  overflow: hidden;
+}
+
+.rundown-content {
+  position: relative;
+  z-index: 1;
+  max-width: 400px;
+  margin: auto;
+}
+
+.timeline {
+  position: relative;
+  margin-top: 45px;
+  padding-left: 35px;
+}
+
+/* Garis vertikal */
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 5px;
+  top: 5px;
+  bottom: 5px;
+  width: 1px;
+  background: #8b7770;
+}
+
+/* Setiap kegiatan */
+.timeline-item {
+  position: relative;
+  padding-bottom: 55px;
+}
+
+/* Titik timeline */
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -34px;
+  top: 6px;
+
+  width: 10px;
+  height: 10px;
+
+  background: var(--burgundy);
+  border-radius: 50%;
+}
+
+/* Jam */
+.timeline-time {
+  display: block;
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--burgundy);
+}
+
+/* Nama kegiatan */
+.timeline-item p {
+  margin: 7px 0 0;
+  font-size: 15px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--burgundy);
+}
+
 /* MOBILE RESPONSIVE */
 @media (max-width: 480px) {
 
