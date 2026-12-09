@@ -70,13 +70,10 @@ body {
 
   overflow: hidden;
 
-  background:
-    radial-gradient(
-      ellipse at 50% 45%,
-      #842D40 0%,
-      #641E2D 45%,
-      #3B0D18 100%
-    );
+  background-image: url("assets/bg-hero.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
 }
 
 
