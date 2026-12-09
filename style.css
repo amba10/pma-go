@@ -305,6 +305,16 @@ body {
   margin: 0 0 20px;
 }
 
+.event-eyebrow h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 32px;
+  font-weight: 600;
+  color: var(--burgundy);
+  text-align: center;
+  margin: 0 0 55px;
+
+}
+
 
 /* DIVIDER */
 
