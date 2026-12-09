@@ -1580,7 +1580,7 @@ body.intro-active {
 /* =================================
    OPENING MESSAGE - LUXURY EDITORIAL
 ================================= */
-
+/*
 .opening-message-section {
   position: relative;
   width: 100%;
@@ -1631,7 +1631,61 @@ body.intro-active {
   );
 
   pointer-events: none;
+} */
+
+.opening-message-section {
+  position: relative;
+
+  width: 100%;
+  min-height: 100vh;
+  min-height: 100svh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  box-sizing: border-box;
+
+  padding: 70px 25px 180px;
+
+  text-align: center;
+
+  overflow: hidden;
+
+  background:
+    radial-gradient(
+      ellipse at 50% 45%,
+      #842D40 0%,
+      #641E2D 45%,
+      #3B0D18 100%
+    );
 }
+
+
+/* SUBTLE LIGHT EFFECT */
+
+.opening-message-section::before {
+  content: "";
+
+  position: absolute;
+
+  width: 350px;
+  height: 350px;
+
+  top: 15%;
+  left: 50%;
+
+  transform: translateX(-50%);
+
+  background: radial-gradient(
+    circle,
+    rgba(197, 161, 90, 0.13),
+    transparent 70%
+  );
+
+  pointer-events: none;
+}
+
 
 
 /* CONTENT */
