@@ -749,6 +749,20 @@ font-family: 'Cormorant Garamond', serif;
 
 }
 
+@media (max-width: 480px) {
+
+  .opening-message-panel {
+    width: 88%;
+    min-height: 780px;
+
+    border-radius: 50% 50% 0 0 /
+                   145px 145px 0 0;
+
+    padding: 55px 25px 180px;
+  }
+
+}
+
 
 /* =====================================================
    5. EVENT DETAILS & COUNTDOWN
