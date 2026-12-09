@@ -42,42 +42,30 @@ body {
 
 /* HERO SECTION */
 
-/* ==============================
-   HERO SECTION - FULL SCREEN
-================================ */
-
 
 /* =================================
-   HERO SECTION - LUXURY REDESIGN
+   HERO SECTION - GRAND OPENING
 ================================= */
 
 .hero {
   position: relative;
 
   width: 100%;
-  min-height: 100vh;
-  min-height: 100svh;
-
-  display: flex;
-  align-items: center;
-  justify-content: center;
-
-  box-sizing: border-box;
-
-  padding: 70px 25px 180px;
-
-  text-align: center;
+  height: 100vh;
+  height: 100svh;
+  min-height: 650px;
 
   overflow: hidden;
 
-  background-image: url("assets/bg-hero.jpg");
+  background-image: url("assets/bg-hero.webp");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
+
+  text-align: center;
 }
 
-
-/* SUBTLE LIGHT EFFECT */
+/* SUBTLE GOLD GLOW */
 
 .hero::before {
   content: "";
@@ -98,198 +86,142 @@ body {
     transparent 70%
   );
 
+  z-index: 1;
   pointer-events: none;
 }
 
+/* PMA LOGO */
 
-/* HERO CONTENT */
+.hero-logo {
+  position: absolute;
 
-.hero-content {
-  position: relative;
+  width: clamp(110px, 25%, 155px);
+  height: auto;
+
+  top: 7%;
+  left: 50%;
+
+  transform: translateX(-50%);
 
   z-index: 2;
 
-  width: 100%;
-  max-width: 480px;
-
-  margin: auto;
-}
-
-
-/* EYEBROW */
-
-.hero-eyebrow {
-  font-family: 'Poppins', sans-serif;
-
-  font-size: 10px;
-  font-weight: 400;
-
-  letter-spacing: 3px;
-
-  color: var(--ivory);
-
-  margin: 0 0 22px;
-}
-
-
-/* ORNAMENT */
-
-.hero-ornament,
-.hero-bottom-ornament {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-
-  gap: 12px;
-
-  color: var(--gold);
-}
-
-.hero-ornament span,
-.hero-bottom-ornament span {
-  width: 35px;
-  height: 1px;
-
-  background: var(--gold);
-}
-
-.hero-ornament i,
-.hero-bottom-ornament i {
-  font-size: 12px;
-  font-style: normal;
-}
-
-
-/* MAIN TITLE */
-
-.hero-title {
-  font-family: 'Cormorant Garamond', serif;
-
-  font-size: clamp(58px, 13vw, 86px);
-
-  font-weight: 600;
-
-  line-height: 0.85;
-
-  color: var(--gold);
-
-  margin: 25px 0;
-
-  background: linear-gradient(
-    120deg,
-    #B88B3D,
-    #F7E3A6,
-    #C5A15A,
-    #FFF0C2,
-    #B88B3D
-  );
-
-  -webkit-background-clip: text;
-  background-clip: text;
-
-  -webkit-text-fill-color: transparent;
-}
-
-.hero-title span {
   display: block;
-
-  font-style: italic;
-
-  margin-top: 8px;
 }
 
+/* INVITATION TEXT */
 
-/* SCHOOL NAME */
-
-.hero-school-name {
-  font-family: 'Cormorant Garamond', serif;
-
-  font-size: clamp(23px, 6vw, 32px);
-
-  font-weight: 500;
-
-  line-height: 1.2;
-
-  color: var(--ivory);
-
-  margin: 25px 0 0;
-}
-
-
-/* TAGLINE */
-
-.hero-tagline {
-  font-family: 'Cormorant Garamond', serif;
-
-  font-size: 17px;
-
-  font-style: italic;
-
-  letter-spacing: 0.5px;
-
-  color: #E4C88F;
-
-  margin: 12px 0 0;
-}
-
-
-/* BOTTOM ORNAMENT */
-
-.hero-bottom-ornament {
-  margin-top: 30px;
-}
-
-
-/* CURTAIN */
-
-.curtain {
+.hero-subtitle {
   position: absolute;
 
-  bottom: 0;
+  top: 20%;
   left: 0;
 
   width: 100%;
+  padding: 0 10px;
+
+  box-sizing: border-box;
+
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(12px, 2.5vw, 17px);
+  font-weight: 600;
+
+  letter-spacing: 0.5px;
+
+  color: var(--burgundy);
+
+  text-align: center;
+
+  z-index: 2;
+}
+
+/* GRAND OPENING HEADLINE IMAGE */
+
+.hero-headline {
+  position: absolute;
+
+  width: 90%;
+  max-width: 540px;
   height: auto;
+
+  top: 26%;
+  left: 50%;
+
+  transform: translateX(-50%);
 
   display: block;
 
-  z-index: 3;
-
-  pointer-events: none;
-
-  margin: 0;
-  padding: 0;
+  z-index: 2;
 }
 
+/* PMA BUILDING IMAGE */
 
-/* MOBILE RESPONSIVE */
+.hero-building {
+  position: absolute;
+
+  width: 112%;
+  max-width: 700px;
+  max-height: 48%;
+
+  height: auto;
+
+  bottom: 9%;
+  left: 50%;
+
+  transform: translateX(-50%);
+
+  object-fit: contain;
+  object-position: center bottom;
+
+  display: block;
+
+  z-index: 2;
+}
+
+/* =================================
+   HERO RESPONSIVE
+================================= */
 
 @media (max-width: 480px) {
 
   .hero {
-    min-height: 100svh;
+    height: 100vh;
+    height: 100svh;
+    min-height: 600px;
 
-    padding: 65px 20px 150px;
+    background-position: center;
   }
 
-  .hero-eyebrow {
-    font-size: 9px;
-    letter-spacing: 2.5px;
+  .hero::before {
+    width: 300px;
+    height: 300px;
+    top: 14%;
   }
 
-  .hero-title {
-    font-size: clamp(55px, 15vw, 70px);
+  .hero-logo {
+    width: 125px;
+    top: 7%;
   }
 
-  .hero-school-name {
-    font-size: 25px;
+  .hero-subtitle {
+    top: 20%;
+
+    font-size: 12px;
+    letter-spacing: 0.3px;
   }
 
-  .hero-tagline {
-    font-size: 15px;
+  .hero-headline {
+    width: 90%;
+    top: 26%;
+  }
+
+  .hero-building {
+    width: 115%;
+    max-height: 47%;
+    bottom: 10%;
   }
 
 }
+
 
 
 /* EVENT DETAILS */
