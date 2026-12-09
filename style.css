@@ -1998,3 +1998,101 @@ html body #rsvp-success .success-message {
     font-size: 11px;
   }
 }
+
+
+
+/* =================================
+   HERO SECTION ANIMATION
+================================= */
+
+/* LOGO */
+.hero-logo {
+  opacity: 0;
+  animation: heroLogo 1s ease forwards;
+  animation-delay: 0.3s;
+}
+
+@keyframes heroLogo {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}
+
+
+/* SUBTITLE */
+.hero-subtitle {
+  opacity: 0;
+  animation: heroSubtitle 1s ease forwards;
+  animation-delay: 0.7s;
+}
+
+@keyframes heroSubtitle {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+/* GRAND OPENING HEADLINE */
+.hero-headline {
+  opacity: 0;
+  animation: heroHeadline 1.2s ease forwards;
+  animation-delay: 1.1s;
+}
+
+@keyframes heroHeadline {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 15px) scale(0.96);
+  }
+
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0) scale(1);
+  }
+}
+
+
+/* PMA BUILDING */
+.hero-building {
+  opacity: 0;
+  animation: heroBuilding 1.8s ease forwards;
+  animation-delay: 1.5s;
+}
+
+@keyframes heroBuilding {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 15px) scale(1.04);
+  }
+
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0) scale(1);
+  }
+}
+
+
+/* ACCESSIBILITY */
+@media (prefers-reduced-motion: reduce) {
+  .hero-logo,
+  .hero-subtitle,
+  .hero-headline,
+  .hero-building {
+    animation: none;
+    opacity: 1;
+  }
+}
+
