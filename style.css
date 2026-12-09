@@ -63,8 +63,24 @@ body {
   background-repeat: no-repeat;
 
   text-align: center;
-  border-radius: 0 0 50% 50% / 0 0 5% 5%;
 }
+
+.hero::after {
+  content: "";
+
+  position: absolute;
+
+  bottom: -1px;
+  left: -10%;
+
+  width: 120%;
+  height: 80px;
+
+  background: #F2E9DA;
+
+  border-radius: 50% 50% 0 0;
+
+  z-index: 5;
 
 /* SUBTLE GOLD GLOW */
 
