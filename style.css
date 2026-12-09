@@ -1667,7 +1667,7 @@ body.intro-active {
   pointer-events: none;
 } */
 
-.opening-message-section {
+/* .opening-message-section {
   position: relative;
 
   width: 100%;
@@ -1687,7 +1687,20 @@ body.intro-active {
   overflow: hidden;
 
   background: var(--burgundy);
+} */
+
+.rundown-section {
+  position: relative;
+  width: 100%;
+  background: var(--burgundy);
+  padding: 50px 0 0;
+  box-sizing: border-box;
+  overflow: hidden;
 }
+
+
+/* ARCH PANEL */
+
 
 
 /* SUBTLE LIGHT EFFECT */
