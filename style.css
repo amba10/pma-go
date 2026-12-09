@@ -3,7 +3,7 @@
 
 /* COLOR PALETTE */
 :root {
-  --burgundy: #641E2D;
+  --burgundy: #800020;
   --dark-brown: #38231F;
   --gold: #C5A15A;
   --ivory: #F2E9DA;
@@ -105,7 +105,7 @@ body {
   width: 120%;
   height: 75px;
 
-  background: #800020;
+ background: var(--burgundy);
 
   border-radius: 50% 50% 0 0 / 100% 100% 0 0;
 
