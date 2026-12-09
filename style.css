@@ -2096,3 +2096,34 @@ html body #rsvp-success .success-message {
   }
 }
 
+/* =================================
+   OPENING MESSAGE - BOTTOM CURTAIN
+================================= */
+
+.opening-message {
+  position: relative;
+  z-index: 2;
+  overflow: visible;
+}
+
+.opening-message-curtain {
+  position: absolute;
+
+  bottom: 0;
+  left: 0;
+
+  width: 100%;
+  height: auto;
+
+  display: block;
+
+  z-index: 5;
+  pointer-events: none;
+}
+
+/* EVENT DETAILS */
+
+.event-details {
+  position: relative;
+  z-index: 1;
+}
