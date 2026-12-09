@@ -2106,20 +2106,7 @@ html body #rsvp-success .success-message {
   overflow: visible;
 }
 
-.opening-message-curtain {
-  position: absolute;
 
-  bottom: 0;
-  left: 0;
-
-  width: 100%;
-  height: auto;
-
-  display: block;
-
-  z-index: 5;
-  pointer-events: none;
-}
 
 /* EVENT DETAILS */
 
@@ -2132,17 +2119,34 @@ html body #rsvp-success .success-message {
    BURGUNDY CURTAIN SECTION DIVIDER
 ================================= */
 
-.section-curtain {
-  position: relative;
-  width: 100%;
-  line-height: 0;
-  margin-top: -1px;
-  z-index: 2;
-}
 
 .section-curtain img {
   display: block;
   width: 100%;
   height: auto;
   pointer-events: none;
+}
+
+/* =================================
+   BURGUNDY CURTAIN - SECTION DIVIDER
+================================= */
+
+.section-curtain {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+
+  width: 100%;
+  height: auto;
+
+  display: block;
+  transform: translateY(50%);
+
+  z-index: 5;
+  pointer-events: none;
+}
+
+.event-details {
+  position: relative;
+  z-index: 1;
 }
