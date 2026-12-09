@@ -44,7 +44,6 @@ body {
   width: 60%;
 }
 
-/* HERO SECTION */
 
 
 /* =================================
@@ -252,7 +251,6 @@ body {
 
 
 
-/* EVENT DETAILS */
 
 /* =================================
    EVENT DETAILS - LUXURY REDESIGN
@@ -1704,7 +1702,26 @@ body.intro-active {
 
 
 /* ARCH PANEL */
+.opening-message-panel {
+  position: relative;
 
+  width: 82%;
+  max-width: 450px;
+  min-height: 850px;
+
+  margin: 0 auto;
+
+  background: #fff7ec;
+  border: 2px solid #c9a34a;
+
+  border-radius: 50% 50% 0 0 /
+                 180px 180px 0 0;
+
+  box-sizing: border-box;
+  padding: 65px 30px 200px;
+
+  z-index: 1;
+}
 
 
 /* SUBTLE LIGHT EFFECT */
