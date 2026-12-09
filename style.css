@@ -40,6 +40,10 @@ body {
   overflow: hidden;
 }
 
+.open-title p {
+  width: 60%;
+}
+
 /* HERO SECTION */
 
 
