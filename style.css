@@ -1676,19 +1676,13 @@ body.intro-active {
 
   overflow: hidden;
 
-  background:
-    radial-gradient(
-      ellipse at 50% 45%,
-      #800020 0%,
-      #641E2D 45%,
-      #3B0D18 100%
-    );
+  background: var(--burgundy);
 }
 
 
 /* SUBTLE LIGHT EFFECT */
 
-.opening-message-section::before {
+/*.opening-message-section::before {
   content: "";
 
   position: absolute;
