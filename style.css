@@ -1343,7 +1343,7 @@ body.intro-active {
   position: absolute;
   top: 12%;
   left: 0;
-  width: 100%;
+  width: 75%;
   z-index: 5;
 
   margin: 0;
@@ -1381,7 +1381,7 @@ body.intro-active {
 /* Gambar pita */
 .ribbon-art {
   display: block;
-  width: 100%;
+  width: 75%;
   height: auto;
   pointer-events: none;
   transform-origin: center center;
