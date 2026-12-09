@@ -1611,7 +1611,7 @@ body.intro-active {
 
 /* SUBTLE GOLD LIGHT */
 
-.opening-message-section::before {
+/* .opening-message-section::before {
   content: "";
 
   position: absolute;
