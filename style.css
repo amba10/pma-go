@@ -124,11 +124,16 @@ body.intro-active {
 .open-title {
   position: absolute;
   top: 12%;
-  left: 0;
-  width: 75%;
-  z-index: 5;
+  left: 50%;
+  transform: translateX(-50%);
 
+  width: 100%;
+  max-width: 500px;
+  padding: 0 20px;
+
+  z-index: 5;
   margin: 0;
+
   text-align: center;
 
   color: #c5a15a;
@@ -163,8 +168,12 @@ body.intro-active {
 /* Gambar pita */
 .ribbon-art {
   display: block;
+
   width: 75%;
   height: auto;
+
+  margin: 0 auto;
+
   pointer-events: none;
   transform-origin: center center;
 }
