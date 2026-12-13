@@ -877,7 +877,7 @@ font-family: 'Cormorant Garamond', serif;
 }
 
 .countdown-content h2 {
-  font-family: 'Cormorant Garamond', serif;
+  font-family: 'Cormorant Garamond', serif !important;
   font-size: 32px;
   font-weight: 600;
   color: var(--burgundy);
