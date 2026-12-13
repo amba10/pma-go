@@ -198,19 +198,30 @@ document.addEventListener("DOMContentLoaded", function () {
 
     }, 1700);
 
-    // 4. Hilangkan opening dan tampilkan Hero
-    setTimeout(function () {
 
-      introScreen.remove();
-      document.body.classList.remove("intro-active");
+// 4. Hilangkan opening dan tampilkan Hero
+setTimeout(function () {
 
-      // 5. Mulai musik terdengar ketika Hero muncul
-      if (backgroundMusic) {
-        backgroundMusic.currentTime = 0;
-        backgroundMusic.volume = 0.4;
-      }
+  introScreen.remove();
+  document.body.classList.remove("intro-active");
 
-    }, 3900);
+  // Mulai succession animation pada Hero
+  const heroSection = document.querySelector(".hero");
+
+  if (heroSection) {
+    requestAnimationFrame(function () {
+      heroSection.classList.add("is-visible");
+    });
+  }
+
+  // Musik mulai terdengar
+  if (backgroundMusic) {
+    backgroundMusic.currentTime = 0;
+    backgroundMusic.volume = 0.4;
+  }
+
+}, 3900);
+
 
   });
 
