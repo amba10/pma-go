@@ -155,14 +155,17 @@ document.addEventListener("DOMContentLoaded", function () {
 });
 
 
+
 /* ==============================
    OPENING INVITATION ANIMATION
+   + BACKGROUND MUSIC
 ================================ */
 
 document.addEventListener("DOMContentLoaded", function () {
 
   const introScreen = document.getElementById("introScreen");
   const openButton = document.getElementById("openInvitation");
+  const backgroundMusic = document.getElementById("backgroundMusic");
 
   if (!introScreen || !openButton) return;
 
@@ -175,24 +178,41 @@ document.addEventListener("DOMContentLoaded", function () {
     isOpened = true;
     openButton.disabled = true;
 
-    // 1. Pita terlepas dan jatuh
+    // 1. Siapkan musik dalam keadaan tanpa suara
+    // agar browser mengizinkan playback melalui interaksi pengguna
+    if (backgroundMusic) {
+      backgroundMusic.volume = 0;
+
+      backgroundMusic.play().catch(function (error) {
+        console.log("Musik belum dapat diputar:", error);
+      });
+    }
+
+    // 2. Pita terlepas dan jatuh
     introScreen.classList.add("is-ribbon-falling");
 
-    // 2. Tunggu pita jatuh, lalu buka amplop
+    // 3. Tunggu pita jatuh, lalu buka amplop
     setTimeout(function () {
 
       introScreen.classList.add("is-envelope-opening");
 
     }, 1700);
 
-    // 3. Hilangkan opening agar Hero terlihat
+    // 4. Hilangkan opening dan tampilkan Hero
     setTimeout(function () {
 
       introScreen.remove();
       document.body.classList.remove("intro-active");
+
+      // 5. Mulai musik terdengar ketika Hero muncul
+      if (backgroundMusic) {
+        backgroundMusic.currentTime = 0;
+        backgroundMusic.volume = 0.4;
+      }
 
     }, 3900);
 
   });
 
 });
+
