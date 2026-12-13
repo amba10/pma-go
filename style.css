@@ -2149,7 +2149,7 @@ html body #rsvp-success .success-message {
   height: auto;
 
   display: block;
-  transform: translateY(50%);
+  transform: translateY(20%);
 
   z-index: 5;
   pointer-events: none;
