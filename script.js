@@ -220,7 +220,7 @@ setTimeout(function () {
     backgroundMusic.volume = 0.4;
   }
 
-}, 3900);
+}, 3000);
 
 
   });
