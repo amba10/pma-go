@@ -722,7 +722,7 @@ font-family: 'Cormorant Garamond', serif;
 }
 @media (max-width: 768px) {
   .anak {
-    width: 220px !important;
+    width: 280px !important;
     max-width: none !important;
     height: auto !important;
   }
