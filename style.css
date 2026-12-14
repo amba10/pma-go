@@ -47,7 +47,7 @@ body {
    2. OPENING INVITATION — ENVELOPE & RIBBON
 ===================================================== */
 .open-title p {
-  width: 60%;
+  width: 50%;
 }
 
 /* ==============================
@@ -137,10 +137,10 @@ body.intro-active {
   text-align: center;
 
   color: #c5a15a;
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Cormorant Garamond', serif;
   font-size: clamp(14px, 4vw, 30px);
   font-weight: 400;
-  letter-spacing: 0.22em;
+  letter-spacing: normal;
 }
 
 /* Area klik pita */
