@@ -281,6 +281,7 @@ body.intro-active {
   opacity: 0;
   animation: heroLogo 1s ease forwards;
   animation-delay: 0.3s;
+
 }
 
 .hero-subtitle {
@@ -302,12 +303,6 @@ body.intro-active {
   opacity: 0;
   animation: heroSubtitle 1s ease forwards;
   animation-delay: 0.7s;
-
-
-}
-
-   
-
 
 }
 
