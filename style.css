@@ -139,7 +139,7 @@ body.intro-active {
   color: #c5a15a;
   font-family: 'Cormorant Garamond', serif;
   font-size: clamp(14px, 4vw, 30px);
-  font-weight: 400;
+  font-weight: 700;
   letter-spacing: normal;
 }
 
@@ -361,7 +361,7 @@ body.intro-active {
   box-sizing: border-box;
 
   font-family: 'Cormorant Garamond', serif;
-  font-size: clamp(20px, 2.5vw, 30px);
+  font-size: clamp(17px, 2.5vw, 25px);
   font-weight: 700;
 
   letter-spacing: 0.5px;
