@@ -836,13 +836,13 @@ font-family: 'Cormorant Garamond', serif;
 /* CONTENT */
 
 .event-details-content {
-  position: relative;
+   position: relative;
 
-  z-index: 1;
+   z-index: 1;
 
-  width: 100%;
-  max-width: 430px;
-
+   width: 100%;
+   max-width: 430px;
+   padding-top: 30px;
    margin: auto;
 }
 
