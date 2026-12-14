@@ -1329,6 +1329,15 @@ font-family: 'Cormorant Garamond', serif;
   }
 
 }
+/* FIX RUNDOWN POSITION - MOBILE */
+
+@media (max-width: 480px) {
+
+  .rundown-panel .rundown-content {
+    margin-top: -30px !important;
+  }
+
+}
 
 
 /* =====================================================
