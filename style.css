@@ -908,7 +908,7 @@ font-family: 'Cormorant Garamond', serif;
   position: relative;
   z-index: 1;
 
-  margin-top: 100px;
+  margin-top: 0px;
 }
 
 .countdown-content h2 {
