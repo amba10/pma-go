@@ -442,7 +442,7 @@ body.intro-active {
   }
 
   .hero-subtitle {
-    top: 20%;
+    top: 15%;
 
     font-size: 12px;
     letter-spacing: 0.3px;
@@ -450,13 +450,13 @@ body.intro-active {
 
   .hero-headline {
     width: 90%;
-    top: 26%;
+    top: 28%;
   }
 
   .hero-building {
     width: 115%;
     max-height: 47%;
-    bottom: 5%;
+    bottom: 3%;
   }
 
 }
