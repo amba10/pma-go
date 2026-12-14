@@ -913,12 +913,13 @@ font-family: 'Cormorant Garamond', serif;
 
 .countdown-content h2 {
   font-family: 'Cormorant Garamond', serif !important;
-  font-size: 32px;
-  font-weight: 600;
+
+   font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(36px, 8vw, 44px);
+  font-weight: 500;
+  line-height: 1.1;
   color: var(--burgundy);
-  text-align: center;
-   line-height: 1;
-  margin: 15px 0 35px;
+  margin: 0;
 }
 
 
