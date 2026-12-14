@@ -1334,7 +1334,7 @@ font-family: 'Cormorant Garamond', serif;
 @media (max-width: 480px) {
 
   .rundown-panel .rundown-content {
-    margin-top: -10px !important;
+    margin-top: 3px !important;
   }
 
 }
