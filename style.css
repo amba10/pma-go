@@ -285,21 +285,23 @@ body.intro-active {
 }
 
 .hero-subtitle {
-  position: absolute;
-  top: 30%;
+
+position: absolute;
+  top: 23%;
   left: 0;
   width: 100%;
-  padding: 0 10px;
+  padding: 0 15px;
   box-sizing: border-box;
   z-index: 2;
-   
-  font-family: 'Cormorant Garamond', serif !important;
-  font-size: clamp(36px, 8vw, 44px) !important;
-  font-weight: 500 !important;
-  line-height: 1.1 !important;
-  letter-spacing: normal !important;
-  color: var(--burgundy) !important;
-  text-align: center;
+
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(16px, 3vw, 20px);
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: normal;
+  color: var(--burgundy);
+  text-align: center;   
+
   opacity: 0;
   animation: heroSubtitle 1s ease forwards;
   animation-delay: 0.7s;
@@ -307,11 +309,11 @@ body.intro-active {
 }
 
 .hero-headline {
-  position: absolute;
+position: absolute;
   width: 90%;
   max-width: 540px;
   height: auto;
-  top: 40%;
+  top: 34%;
   left: 50%;
   transform: translateX(-50%);
   display: block;
@@ -322,6 +324,7 @@ body.intro-active {
 }
 
 .hero-building {
+
   position: absolute;
   width: 112%;
   max-width: 700px;
@@ -334,7 +337,7 @@ body.intro-active {
   object-position: center bottom;
   display: block;
   z-index: 2;
-  opacity: 0;
+      opacity: 0;
   animation: heroBuilding 1.8s ease forwards;
   animation-delay: 1.5s;
 }
