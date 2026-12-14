@@ -913,7 +913,7 @@ font-family: 'Cormorant Garamond', serif;
   font-weight: 600;
   color: var(--burgundy);
   text-align: center;
-
+   line-height: 1.5;
   margin: 15px 0 35px;
 }
 
