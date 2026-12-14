@@ -382,7 +382,7 @@ body.intro-active {
   max-width: 540px;
   height: auto;
 
-  top: 17%;
+  top: 10%;
   left: 50%;
 
   transform: translateX(-50%);
