@@ -290,11 +290,11 @@ body.intro-active {
   width: 100%;
   padding: 0 10px;
   box-sizing: border-box;
-  letter-spacing: 0.5px;
   z-index: 2;
-  font-family: "Cormorant Garamond", serif !important;
-  font-size: clamp(12px, 3vw, 16px) !important;
-  font-weight: 600 !important;
+   
+  font-family: 'Cormorant Garamond', serif !important;
+  font-size: clamp(36px, 8vw, 44px) !important;
+  font-weight: 500 !important;
   line-height: 1.1 !important;
   letter-spacing: normal !important;
   color: var(--burgundy) !important;
@@ -302,13 +302,13 @@ body.intro-active {
   opacity: 0;
   animation: heroSubtitle 1s ease forwards;
   animation-delay: 0.7s;
-  font-family: "Cormorant Garamond", serif !important;
-  font-size: clamp(12px, 3vw, 16px) !important;
-  font-weight: 500 !important;
-  line-height: 1.1 !important;
-  letter-spacing: normal !important;
-  color: var(--burgundy) !important;
-  text-align: center;
+
+
+}
+
+   
+
+
 }
 
 .hero-headline {
