@@ -781,7 +781,7 @@ font-family: 'Cormorant Garamond', serif;
   }
 
   .opening-message-divider {
-    margin-bottom: 28px;
+    margin-bottom: 0px;
   }
 
   .bottom-divider {
@@ -792,6 +792,11 @@ font-family: 'Cormorant Garamond', serif;
   .opening-message-signature {
     font-size: 21px;
   }
+
+   .anak {
+  width: 200px;
+  height: auto;
+}
 
 }
 
