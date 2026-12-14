@@ -842,8 +842,12 @@ font-family: 'Cormorant Garamond', serif;
 
    width: 100%;
    max-width: 430px;
-   padding-top: 30px;
    margin: auto;
+}
+
+.event-details .event-details-content {
+  position: relative;
+  top: 30px;
 }
 
 
