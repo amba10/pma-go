@@ -1175,7 +1175,7 @@ font-family: 'Cormorant Garamond', serif;
                  180px 180px 0 0;
 
   box-sizing: border-box;
-  padding: 65px 30px 200px;
+  padding: 45px 30px 200px;
 
   z-index: 1;
 }
@@ -1308,7 +1308,7 @@ font-family: 'Cormorant Garamond', serif;
     border-radius: 50% 50% 0 0 /
                    145px 145px 0 0;
 
-    padding: 55px 25px 180px;
+    padding: 35px 25px 180px;
   }
 
   .rundown-content h2 {
