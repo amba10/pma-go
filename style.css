@@ -373,30 +373,6 @@ body.intro-active {
   z-index: 2;
 }
 
-/* =================================
-   HERO SUBTITLE POSITION
-================================= */
-
-/* COME CELEBRATE WITH US */
-.hero .subtitle-top {
-  top: 20%;
-}
-
-/* JOIN US FOR THE */
-.hero .subtitle-second {
-  top: 23%;
-}
-
-/* OF PAPUA MONTESSORI ACADEMY */
-.hero .subtitle-bottom {
-  top: 52%;
-}
-
-/* EVENT DATE */
-.hero .subtitle-date {
-  top: 55%;
-}
-
 /* GRAND OPENING HEADLINE IMAGE */
 
 .hero-headline {
@@ -482,22 +458,6 @@ body.intro-active {
     max-height: 47%;
     bottom: 10%;
   }
-
-   .hero .subtitle-top {
-  top: 20%;
-}
-
-.hero .subtitle-second {
-  top: 23%;
-}
-
-.hero .subtitle-bottom {
-  top: 52%;
-}
-
-.hero .subtitle-date {
-  top: 55%;
-}
 
 }
 
