@@ -1130,6 +1130,7 @@ font-family: 'Cormorant Garamond', serif;
    .countdown-content h2 {
   font-size: 29px;
   margin: 15px 0 25px;
+      line-height: 1.3;
 }
 
 }
