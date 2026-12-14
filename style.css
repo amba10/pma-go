@@ -337,7 +337,7 @@ body.intro-active {
   width: clamp(110px, 25%, 155px);
   height: auto;
 
-  top: 10%;
+  top: 5%;
   left: 50%;
 
   transform: translateX(-50%);
@@ -352,7 +352,7 @@ body.intro-active {
 .hero-subtitle {
   position: absolute;
 
-  top: 15%;
+  top: 10%;
   left: 0;
 
   width: 100%;
@@ -382,7 +382,7 @@ body.intro-active {
   max-width: 540px;
   height: auto;
 
-  top: 10%;
+  top: 12%;
   left: 50%;
 
   transform: translateX(-50%);
