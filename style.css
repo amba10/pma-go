@@ -337,7 +337,7 @@ body.intro-active {
   width: clamp(110px, 25%, 155px);
   height: auto;
 
-  top: 7%;
+  top: 10%;
   left: 50%;
 
   transform: translateX(-50%);
