@@ -468,23 +468,22 @@ body.intro-active {
 
 @media (max-width: 480px) {
 
-  /* LOGO PMA - tetap */
   .hero-logo {
     top: 7%;
   }
 
-  /* COME CELEBRATE WITH US */
   .hero-subtitle {
     top: 18%;
   }
 
-  /* GRAND OPENING HEADLINE */
   .hero-headline {
-    top: 22%;
+    width: 90%;
+    top: 23%;
   }
 
-  /* GEDUNG PMA - tetap */
   .hero-building {
+    width: 115%;
+    max-height: 47%;
     bottom: 3%;
   }
 
