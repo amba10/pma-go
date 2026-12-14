@@ -461,6 +461,34 @@ body.intro-active {
 
 }
 
+/*new position hero*/
+/* =================================
+   HERO SPACING - MOBILE REFINEMENT
+================================= */
+
+@media (max-width: 480px) {
+
+  /* LOGO PMA - tetap */
+  .hero-logo {
+    top: 7%;
+  }
+
+  /* COME CELEBRATE WITH US */
+  .hero-subtitle {
+    top: 18%;
+  }
+
+  /* GRAND OPENING HEADLINE */
+  .hero-headline {
+    top: 22%;
+  }
+
+  /* GEDUNG PMA - tetap */
+  .hero-building {
+    bottom: 3%;
+  }
+
+}
 
 /* =====================================================
    4. OPENING MESSAGE
