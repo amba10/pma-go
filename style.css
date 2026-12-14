@@ -716,7 +716,8 @@ font-family: 'Cormorant Garamond', serif;
 }
 
 .anak {
-  width: 200px;
+  width: 50%;
+  max-width: 200px;
   height: auto;
 }
 
@@ -792,11 +793,6 @@ font-family: 'Cormorant Garamond', serif;
   .opening-message-signature {
     font-size: 21px;
   }
-
-   .anak {
-  width: 200px;
-  height: auto;
-}
 
 }
 
