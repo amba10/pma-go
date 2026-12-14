@@ -716,16 +716,17 @@ font-family: 'Cormorant Garamond', serif;
 }
 
 .anak {
-  width: 70%;
+  width: 50%;
   max-width: 200px;
   height: auto;
 }
 @media (max-width: 768px) {
   .anak {
-    width: 150px !important;
-    max-width: 170px !important;
+    width: 220px !important;
+    max-width: none !important;
     height: auto !important;
   }
+}
 }
 
 
