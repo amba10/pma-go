@@ -156,6 +156,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
 
 
+
 /* ==============================
    OPENING INVITATION ANIMATION
    + BACKGROUND MUSIC
@@ -178,10 +179,11 @@ document.addEventListener("DOMContentLoaded", function () {
     isOpened = true;
     openButton.disabled = true;
 
-    // 1. Siapkan musik dalam keadaan tanpa suara
-    // agar browser mengizinkan playback melalui interaksi pengguna
+    // 1. Siapkan musik dalam keadaan MUTED
+    // agar tidak terdengar saat pita disentuh.
     if (backgroundMusic) {
-      backgroundMusic.volume = 0;
+      backgroundMusic.muted = true;
+      backgroundMusic.currentTime = 0;
 
       backgroundMusic.play().catch(function (error) {
         console.log("Musik belum dapat diputar:", error);
@@ -198,32 +200,32 @@ document.addEventListener("DOMContentLoaded", function () {
 
     }, 1700);
 
+    // 4. Hilangkan opening dan tampilkan Hero
+    setTimeout(function () {
 
-// 4. Hilangkan opening dan tampilkan Hero
-setTimeout(function () {
+      introScreen.remove();
+      document.body.classList.remove("intro-active");
 
-  introScreen.remove();
-  document.body.classList.remove("intro-active");
+      const heroSection = document.querySelector(".hero");
 
-  // Mulai succession animation pada Hero
-  const heroSection = document.querySelector(".hero");
+      if (heroSection) {
+        requestAnimationFrame(function () {
 
-  if (heroSection) {
-    requestAnimationFrame(function () {
-      heroSection.classList.add("is-visible");
-    });
-  }
+          heroSection.classList.add("is-visible");
 
-  // Musik mulai terdengar
-  if (backgroundMusic) {
-    backgroundMusic.currentTime = 0;
-    backgroundMusic.volume = 0.4;
-  }
+          // 5. Musik mulai terdengar bersamaan
+          // dengan kemunculan hero-logo
+          if (backgroundMusic) {
+            backgroundMusic.muted = false;
+          }
 
-}, 3000);
+        });
+      }
 
+    }, 3000);
 
   });
 
 });
+
 
