@@ -1481,10 +1481,15 @@ position: absolute;
   and (-webkit-device-pixel-ratio: 3) {
 
   .hero-building {
-    width: 100%;
+    width: 125%;
     max-width: none;
-    max-height: 40%;
+    max-height: 42%;
+    height: auto;
     bottom: -2%;
+    left: 50%;
+    transform: translateX(-50%);
+    object-fit: contain;
+    object-position: center bottom;
   }
 
 }
