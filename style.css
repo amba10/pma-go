@@ -1536,7 +1536,7 @@ position: absolute;
     height: auto;
 
     left: 50%;
-    bottom: -2%;
+    bottom: -10%;
     transform: translateX(-50%);
 
     object-fit: contain;
