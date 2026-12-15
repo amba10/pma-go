@@ -1487,66 +1487,88 @@ position: absolute;
    IPHONE 16 ONLY — HERO FULL SCREEN
 ========================================= */
 
+
+/* =========================================
+   IPHONE 16 ONLY — HERO NATURAL HEIGHT
+========================================= */
+
 @media only screen
   and (min-width: 390px)
   and (max-width: 396px)
   and (-webkit-device-pixel-ratio: 3) {
 
-  /* HERO */
+  /* HERO CONTAINER */
   .hero {
     position: relative;
     width: 100%;
-    height: 100svh;
+    height: auto;
     min-height: 0;
-    max-height: 100svh;
+    max-height: none;
     overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
   }
 
-  /* LOGO PMA */
+  /* LOGO */
   .hero-logo {
+    position: relative;
     width: 115px;
     max-width: none;
     height: auto;
-    top: 6%;
-    left: 50%;
-    transform: translateX(-50%);
+
+    top: auto;
+    left: auto;
+    transform: none;
+
+    margin: 45px auto 0;
   }
 
   /* SUBTITLE */
   .hero-subtitle {
-    top: 17%;
-    left: 0;
+    position: relative;
+    top: auto;
+    left: auto;
     width: 100%;
+
+    margin: 30px auto 0;
     padding: 0 10px;
+
     font-size: 17px;
     line-height: 1.1;
-    letter-spacing: 0;
     text-align: center;
   }
 
   /* HEADLINE + DATE */
   .hero-headline {
+    position: relative;
     width: 88%;
     max-width: none;
     height: auto;
-    top: 24%;
-    left: 50%;
-    transform: translateX(-50%);
+
+    top: auto;
+    left: auto;
+    transform: none;
+
+    margin: 28px auto 0;
   }
 
   /* BUILDING */
   .hero-building {
-    position: absolute;
+    position: relative;
+
     width: 120%;
     max-width: none;
-    max-height: 36svh;
+    max-height: none;
     height: auto;
 
-    left: 50%;
-    top: 62%;
+    top: auto;
+    left: auto;
     bottom: auto;
 
-    transform: translateX(-50%);
+    transform: none;
+
+    margin: 25px 0 0 -10%;
 
     object-fit: contain;
     object-position: center bottom;
