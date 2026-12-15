@@ -151,18 +151,17 @@ document.addEventListener("DOMContentLoaded", function () {
 
 if (kehadiran.value === "Hadir") {
 
-  successMain.textContent = "Sampai Jumpa di";
+
 
   successSignature.innerHTML =
-    "Papua Montessori Academy<br>" +
+    "Sampai Bertemu di"<br> +
+      "Papua Montessori Academy<br>" +
     "Sabtu, 19 December 2026.";
 
 } else {
 
-  successMain.textContent = "Terima Kasih!";
-
-  successSignature.textContent =
-    "Konfirmasi Anda telah kami terima.";
+  successMain.textContent = "Terima Kasih!<br>" +
+      "Konfirmasi Anda telah kami terima.";
 
 }
 
