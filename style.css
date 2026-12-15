@@ -1477,17 +1477,6 @@ position: absolute;
 }
 
 
-/* =====================================
-   KHUSUS IPHONE 16
-   HERO SECTION
-===================================== */
-
-
-/* =========================================
-   IPHONE 16 ONLY — HERO FULL SCREEN
-========================================= */
-
-
 /* =========================================
    IPHONE 16 ONLY — HERO NATURAL HEIGHT
 ========================================= */
@@ -1554,28 +1543,31 @@ position: absolute;
   }
 
   /* BUILDING */
-  .hero-building {
-    position: relative;
+ 
+/* BUILDING — IPHONE 16 */
+.hero-building {
+  position: relative;
 
-    width: 120%;
-    max-width: none;
-    max-height: none;
-    height: auto;
+  width: 100%;
+  max-width: none;
+  max-height: none;
+  height: auto;
 
-    top: auto;
-    left: auto;
-    bottom: auto;
+  top: auto;
+  left: auto;
+  bottom: auto;
 
-    transform: none;
+  transform: none;
 
-    margin: 25px 0 0 -10%;
+  display: block;
+  margin: 12px auto 0;
 
-    object-fit: contain;
-    object-position: center bottom;
+  object-fit: contain;
+  object-position: center center;
 
-    display: block;
-    z-index: 2;
-  }
+  z-index: 2;
+}
+
 
   /* BURGUNDY CURVE */
   .hero::after {
