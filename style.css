@@ -68,23 +68,56 @@ html body #rsvp-success {
   border-radius: 0 !important;
 }
 
+
 html body #rsvp-success .success-message {
   width: 100% !important;
   max-width: 420px !important;
   min-height: 280px !important;
-  display: flex !important;
-  align-items: center !important;
-  justify-content: center !important;
+
+  display: block !important;
+
   box-sizing: border-box !important;
+  padding: 35px 25px !important;
+
   background: #641E2D !important;
   border: 1px solid #C5A15A !important;
   border-radius: 5px !important;
-  color: #F2E9DA !important;
-  font-family: "Cormorant Garamond", serif !important;
-  font-size: clamp(25px, 7vw, 34px) !important;
-  line-height: 1.5 !important;
+
   text-align: center !important;
 }
+
+/* TULISAN UTAMA */
+html body #rsvp-success .success-main {
+  display: block !important;
+  width: 100% !important;
+  margin: 0 0 20px !important;
+
+  font-family: "Cormorant Garamond", serif !important;
+  font-size: clamp(25px, 7vw, 34px) !important;
+  font-weight: 500 !important;
+  line-height: 1.5 !important;
+
+  color: #F2E9DA !important;
+  text-align: center !important;
+}
+
+/* CLOSING SIGNATURE */
+html body #rsvp-success .closing-signature {
+  display: block !important;
+  width: 100% !important;
+  margin: 0 !important;
+
+  font-family: "Cormorant Garamond", serif !important;
+  font-size: 19px !important;
+  font-style: italic !important;
+  font-weight: 400 !important;
+  line-height: 1.6 !important;
+
+  color: #C5A15A !important;
+  text-align: center !important;
+}
+
+
 
 /* =====================================================
    2. OPENING INVITATION
@@ -780,6 +813,13 @@ position: absolute;
   margin: 7px 0 0;
 }
 
+.timeline-item p .performer-name {
+  font-family: "Cormorant Garamond", serif !important;
+  font-style: italic !important;
+  font-weight: 500 !important;
+  text-transform: capitalize !important;
+}
+
 .rundown-curtain {
   position: absolute;
   bottom: 0;
@@ -1097,6 +1137,8 @@ position: absolute;
   font-weight: 500;
   line-height: 1.5;
   text-align: center;
+
+  
 }
 
 [hidden] {
@@ -1130,25 +1172,7 @@ position: absolute;
   box-shadow: none;
 }
 
-#rsvp-success .success-message {
-  width: 100%;
-  max-width: 420px;
-  min-height: 280px;
-  padding: 35px 25px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  box-sizing: border-box;
-  background: rgba(242,233,218,0.06);
-  border: 1px solid var(--gold);
-  border-radius: 5px;
-  color: var(--ivory);
-  font-family: "Cormorant Garamond", serif;
-  font-size: clamp(25px, 7vw, 34px);
-  font-weight: 500;
-  line-height: 1.5;
-  text-align: center;
-}
+
 
 /* =====================================================
    9. CLOSING SECTION
