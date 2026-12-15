@@ -200,31 +200,50 @@ document.addEventListener("DOMContentLoaded", function () {
 
     }, 1700);
 
-    // 4. Hilangkan opening dan tampilkan Hero
-    setTimeout(function () {
+   
+// 4. Hilangkan opening dan tampilkan Hero
+setTimeout(function () {
 
-      introScreen.remove();
-      document.body.classList.remove("intro-active");
+  introScreen.remove();
+  document.body.classList.remove("intro-active");
 
-      const heroSection = document.querySelector(".hero");
+  const heroSection = document.querySelector(".hero");
 
-      if (heroSection) {
-        requestAnimationFrame(function () {
+  if (heroSection) {
+    requestAnimationFrame(function () {
 
-          heroSection.classList.add("is-visible");
+      // Hero mulai muncul
+      heroSection.classList.add("is-visible");
 
-          // 5. Musik mulai terdengar bersamaan
-          // dengan kemunculan hero-logo
-          if (backgroundMusic) {
-            backgroundMusic.muted = false;
-          }
+      // Musik mulai dari awal lagu
+      if (backgroundMusic) {
 
-        });
+        backgroundMusic.muted = true;
+
+        const startMusic = function () {
+          backgroundMusic.removeEventListener("seeked", startMusic);
+          backgroundMusic.muted = false;
+        };
+
+        backgroundMusic.addEventListener("seeked", startMusic);
+
+        backgroundMusic.currentTime = 0;
+
+        // Jika posisi sudah di detik 0,
+        // langsung buka suara.
+        if (backgroundMusic.currentTime === 0 &&
+            !backgroundMusic.seeking) {
+          backgroundMusic.removeEventListener("seeked", startMusic);
+          backgroundMusic.muted = false;
+        }
+
       }
 
-    }, 3000);
+    });
+  }
 
-  });
+}, 3000);
+
 
 });
 
