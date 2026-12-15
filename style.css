@@ -1320,6 +1320,7 @@ position: absolute;
     max-height: 47%;
     bottom: 3%;
   }
+   
   .opening-message-section {
     min-height: auto;
     padding: 75px 28px;
@@ -1473,6 +1474,19 @@ position: absolute;
     max-width: none !important;
     height: auto !important;
   }
+}
+
+@media only screen
+  and (width: 393px)
+  and (-webkit-device-pixel-ratio: 3) {
+
+  .hero-building {
+    width: 100%;
+    max-width: none;
+    max-height: 40%;
+    bottom: -2%;
+  }
+
 }
 
 /* =====================================================
