@@ -1527,23 +1527,28 @@ position: absolute;
     transform: translateX(-50%);
   }
 
-  /* BUILDING */
-  .hero-building {
-    position: absolute;
-    width: 125%;
-    max-width: none;
-    max-height: none;
-    height: auto;
+ 
+/* BUILDING - KHUSUS IPHONE 16 */
+.hero-building {
+  position: absolute;
 
-    left: 50%;
-    bottom: -10%;
-    transform: translateX(-50%);
+  width: 125%;
+  max-width: none;
+  height: auto;
+  max-height: none;
 
-    object-fit: contain;
-    object-position: center bottom;
-    display: block;
-    z-index: 2;
-  }
+  left: 50%;
+  top: 65%;
+  bottom: auto;
+
+  transform: translateX(-50%);
+
+  object-fit: contain;
+  object-position: center bottom;
+
+  display: block;
+  z-index: 2;
+}
 
 }
 
