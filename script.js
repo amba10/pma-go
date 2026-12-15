@@ -105,6 +105,8 @@ document.addEventListener("DOMContentLoaded", function () {
   const submitBtn = document.getElementById("submit-btn");
   const formContainer = document.getElementById("rsvp-form-container");
   const successMessage = document.getElementById("rsvp-success");
+   const successMain = document.getElementById("success-main");
+   const successSignature = document.getElementById("success-signature");
 
   // Tampilkan/sembunyikan jumlah tamu
   function updateGuestField() {
@@ -144,7 +146,29 @@ document.addEventListener("DOMContentLoaded", function () {
         mode: "no-cors"
       });
 
-     successMessage.style.display = "flex";
+    
+// CONDITIONAL SUCCESS MESSAGE
+
+if (kehadiran.value === "Hadir") {
+
+  successMain.textContent = "Sampai Jumpa di";
+
+  successSignature.innerHTML =
+    "Papua Montessori Academy<br>" +
+    "Sabtu, 19 December 2026.";
+
+} else {
+
+  successMain.textContent = "Terima Kasih!";
+
+  successSignature.textContent =
+    "Konfirmasi Anda telah kami terima.";
+
+}
+
+// Tampilkan success message
+successMessage.style.display = "flex";
+
 
     } catch (error) {
       alert("Konfirmasi gagal dikirim. Silakan periksa koneksi internet dan coba lagi.");
