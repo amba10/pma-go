@@ -1482,24 +1482,31 @@ position: absolute;
    HERO SECTION
 ===================================== */
 
+
+/* =========================================
+   IPHONE 16 ONLY — HERO FULL SCREEN
+========================================= */
+
 @media only screen
   and (min-width: 390px)
   and (max-width: 396px)
   and (-webkit-device-pixel-ratio: 3) {
 
-  /* HERO CONTAINER */
+  /* HERO */
   .hero {
+    position: relative;
     width: 100%;
     height: 100svh;
-    min-height: 650px;
+    min-height: 0;
+    max-height: 100svh;
     overflow: hidden;
-    background-position: center;
   }
 
-  /* LOGO */
+  /* LOGO PMA */
   .hero-logo {
-    width: 125px;
+    width: 115px;
     max-width: none;
+    height: auto;
     top: 6%;
     left: 50%;
     transform: translateX(-50%);
@@ -1510,47 +1517,52 @@ position: absolute;
     top: 17%;
     left: 0;
     width: 100%;
-    padding: 0 12px;
-    font-size: 18px;
+    padding: 0 10px;
+    font-size: 17px;
     line-height: 1.1;
-    letter-spacing: 0.3px;
+    letter-spacing: 0;
     text-align: center;
   }
 
-  /* HEADLINE */
+  /* HEADLINE + DATE */
   .hero-headline {
-    width: 84%;
+    width: 88%;
     max-width: none;
     height: auto;
-    top: 23%;
+    top: 24%;
     left: 50%;
     transform: translateX(-50%);
   }
 
- 
-/* BUILDING - KHUSUS IPHONE 16 */
-.hero-building {
-  position: absolute;
+  /* BUILDING */
+  .hero-building {
+    position: absolute;
+    width: 120%;
+    max-width: none;
+    max-height: 36svh;
+    height: auto;
 
-  width: 125%;
-  max-width: none;
-  height: auto;
-  max-height: none;
+    left: 50%;
+    top: 62%;
+    bottom: auto;
 
-  left: 50%;
-  top: 65%;
-  bottom: auto;
+    transform: translateX(-50%);
 
-  transform: translateX(-50%);
+    object-fit: contain;
+    object-position: center bottom;
 
-  object-fit: contain;
-  object-position: center bottom;
+    display: block;
+    z-index: 2;
+  }
 
-  display: block;
-  z-index: 2;
+  /* BURGUNDY CURVE */
+  .hero::after {
+    height: 65px;
+    bottom: -1px;
+  }
+
 }
 
-}
 
 
 /* =====================================================
